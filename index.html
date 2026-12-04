@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Wildfire Engineers · FIRST LEGO League · Robot Design</title>
+<meta name="description" content="The Wildfire Engineers are a FIRST LEGO League team from Hartsdale, NY. See how we planned our routes, built attachments, and used gyro and encoder data to make our robot drive straight." />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Wildfire Engineers · FIRST LEGO League" />
+<meta property="og:description" content="How we turned a whole field into a plan, and a drifting robot into one that drives straight." />
+<link rel="stylesheet" href="assets/style.css" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔥</text></svg>" />
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-in">
+    <a class="brand" href="#top"><span class="mark">🔥</span> Wildfire Engineers</a>
+    <div class="nav-links">
+      <a href="#story">Our robot story</a>
+      <a href="#attachments">Attachments</a>
+      <a href="#data">Our data</a>
+      <a href="#missions">Missions</a>
+      <a href="#team">Team</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="hero-in">
+    <div>
+      <p class="eyebrow">FIRST LEGO League · BIOGLOW 2026–27</p>
+      <h1>We are the <span>Wildfire Engineers</span></h1>
+      <p class="lead">We came together in September as a new team. Some of us had done FIRST LEGO League before and some of us knew SPIKE Prime, but we had different ideas about where to start. This is how we turned a whole field into a plan, and a drifting robot into one that drives straight.</p>
+      <div class="chips">
+        <span class="chip">Hartsdale, NY</span>
+        <span class="chip">WCDC × AI Future</span>
+        <span class="chip">SPIKE Prime + Pybricks</span>
+        <span class="chip">2 robots · red side + blue side</span>
+      </div>
+      <a class="btn" href="#story">Read our robot story</a>
+      <a class="btn ghost" href="#data">See our data</a>
+    </div>
+    <figure class="photo" data-photo="img/hero-team-robot.jpg">
+      <div class="ph">Team photo with the robot<small>coming soon</small></div>
+    </figure>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat"><b>2</b><span>robots, so two groups could build and test at the same time</span></div>
+      <div class="stat"><b>3</b><span>different fields we tested on</span></div>
+      <div class="stat"><b>466</b><span>robot runs logged on our dashboard (Oct 31 – Nov 21)</span></div>
+      <div class="stat"><b>13° → 0.002°</b><span>heading error on a straight drive, before and after tuning</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ROBOT DESIGN STORY ============ -->
+<section class="alt" id="story">
+  <div class="wrap">
+    <p class="kicker">Robot design</p>
+    <h2>Our robot story, one question at a time</h2>
+    <p class="sub">Every problem we solved led us to the next question. Here is the path we took from September until now.</p>
+
+    <div class="chapter">
+      <div class="text">
+        <span class="num">1</span>
+        <p class="q">How do we turn a whole field into a plan?</p>
+        <p>Before we started building, we looked at the whole field. We sorted the missions by how hard they looked, where they were, and what we would have to do to solve them. Would we have to push something? Pull it? Lift it?</p>
+        <p>Location helped us decide first. We split the field into a <b>red side</b> and a <b>blue side</b>. On each side, we started with the missions closest to launch and worked our way out.</p>
+        <p>Once we had a group of missions close together, we asked: <i>can we solve these on the same trip?</i> We have two motors for attachments. If one mission needs a push and the next needs a pull, we can build an arm for each job and carry both on the same run.</p>
+        <p>We built <b>two robots</b> so one group could work on red while the other worked on blue.</p>
+        <p class="next">But would the same plan work when we showed up at competition?</p>
+      </div>
+      <figure class="photo" data-photo="img/field-red-blue.jpg">
+        <div class="ph">The field split into red and blue sides<small>photo or drawing coming soon</small></div>
+      </figure>
+    </div>
+
+    <div class="chapter flip">
+      <div class="text">
+        <span class="num">2</span>
+        <p class="q">The advice that made us test on three fields</p>
+        <p>We got that question from last year's Titan Engineers. They told us their robot worked well in practice, but their competition scores did not show what they had been seeing at home. That stuck with us.</p>
+        <p>So we tested on <b>three fields</b>: at our center, at home, and at another center. What we took away: <b>leave room for error.</b> If the robot has to land in exactly the right spot every time, a small difference can throw off the rest of the run.</p>
+        <p>That is why we put an <b>aligner</b> on the front. If the robot comes in a little too far left or right, it guides the robot toward the center of the mission model. We use it like a checkpoint: once the robot lines up again, it starts the next move from a spot we know.</p>
+      </div>
+      <figure class="photo" data-photo="img/front-aligner.jpg">
+        <div class="ph">Front aligner lining up on a mission model<small>coming soon</small></div>
+      </figure>
+    </div>
+
+    <div class="chapter" id="attachments">
+      <div class="text">
+        <span class="num">3</span>
+        <p class="q">How do we lift the research platform?</p>
+        <p>Michael and Evan worked on missions 8 and 9, where the robot has to lift the research platform.</p>
+        <div class="compare">
+          <div class="card">
+            <span class="tag no">Version 1 · motor arm</span>
+            <p>An arm driven by two motors. When we ran it, the end moved in a circle as it tried to lift. We changed the gears for more turning force, but the motors still stalled.</p>
+          </div>
+          <div class="card">
+            <span class="tag yes">Version 2 · passive lever</span>
+            <p>A lever on a hinge. The robot drives it against the bottom of the platform, the lever pivots up and lifts it. <b>The robot does the work by driving.</b> It worked better, so we kept it.</p>
+          </div>
+        </div>
+        <p class="next" style="margin-top:14px">Even with the new lever, the robot still had to drive up to the platform straight.</p>
+      </div>
+      <div class="two-photos">
+        <figure class="photo" data-photo="img/arm-v1-motor.jpg">
+          <div class="ph">Version 1: two-motor arm<small>coming soon</small></div>
+        </figure>
+        <figure class="photo" data-photo="img/arm-v2-lever.jpg">
+          <div class="ph">Version 2: passive lever<small>coming soon</small></div>
+        </figure>
+      </div>
+    </div>
+
+    <div class="chapter flip">
+      <div class="text">
+        <span class="num">4</span>
+        <p class="q">Different missions, same problem</p>
+        <p><b>Missions 1–3:</b> on mission 1, if we sped up too fast, the robot could turn toward the wall and get stuck. On Flip the Rock, we had a small hole to line up with, so going a little off course meant missing it.</p>
+        <p><b>Missions 4–5:</b> we added more axles to help catch the leaves, but the robot kept drifting and sometimes would not finish.</p>
+        <p><b>Missions 8–9:</b> the lever could lift the platform, but only if we got it to the right spot.</p>
+        <p>We were working on different missions, but we kept running into the same problem: <b>how do we get the robot to drive straight?</b></p>
+        <p>We used the <b>gyro</b> in the hub. It tells the robot which way it is facing. If the robot starts turning away from the heading we asked for, the drive code uses that reading to correct it. The <b>motor encoders</b> measure how far the wheels turn, so the robot knows how far it drove. We checked that by measuring how far it really moved on the field.</p>
+      </div>
+      <figure class="photo" data-photo="img/hub-gyro-code.jpg">
+        <div class="ph">The hub and our Pybricks drive code<small>screenshot coming soon</small></div>
+      </figure>
+    </div>
+
+    <div class="chapter">
+      <div class="text">
+        <span class="num">5</span>
+        <p class="q">Why we reset the arms before a run</p>
+        <p>Right now, our code tells an arm motor <i>how long</i> to move. If the arm starts high one time and low the next, running the motor for the same time leaves it in two different places.</p>
+        <p>So at the start of a run, we bring each arm back to the same starting position. We call that <b>homing</b>. It gives us a starting point we can repeat.</p>
+        <p>Our next step: tell the arm <b>what angle to go to</b> instead of how long to move.</p>
+      </div>
+      <figure class="photo" data-photo="img/arm-homing.jpg">
+        <div class="ph">An arm returning to its home position<small>coming soon</small></div>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DATA ============ -->
+<section id="data">
+  <div class="wrap">
+    <p class="kicker">Testing and data</p>
+    <h2>From “that looks straight” to “here's how far off we were”</h2>
+    <p class="sub">Our dashboard saves the gyro and encoder data from every run, so we can see how close we got to what we asked for, and compare runs.</p>
+
+    <div class="big-compare">
+      <div class="reading before"><span>Before tuning</span><b>13°</b><span>off a 0° heading target. You can see this from across the table.</span></div>
+      <div class="arrow">→</div>
+      <div class="reading after"><span>After tuning</span><b>0.002°</b><span>off the same target on one run. Too small to see by eye.</span></div>
+    </div>
+
+    <div class="defs">
+      <div class="card">
+        <h3>Accuracy</h3>
+        <p>How close we get to what we asked for. The 0.002° run shows how accurate we were on <b>that run</b>.</p>
+      </div>
+      <div class="card">
+        <h3>Precision</h3>
+        <p>How close our results are to each other when we try again. To see that, we look at a <b>group of runs</b>, not just one.</p>
+      </div>
+    </div>
+
+    <div class="defs">
+      <div class="card">
+        <h3>How we read the colors</h3>
+        <p>The dashboard colors each measurement so we can spot problems fast. When a run is yellow or red, we open it and look at what happened.</p>
+        <div class="legend">
+          <div><span class="dot" style="background:var(--green)"></span>Within our 2% tolerance</div>
+          <div><span class="dot" style="background:var(--yellow)"></span>Missed the green range</div>
+          <div><span class="dot" style="background:var(--red)"></span>Far off, below 75%</div>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Runs logged each class day</h3>
+        <p>466 runs in four Saturdays of testing.</p>
+        <div class="bars">
+          <div style="height:100%"><span>156</span></div>
+          <div style="height:83%"><span>130</span></div>
+          <div style="height:48%"><span>75</span></div>
+          <div style="height:67%"><span>105</span></div>
+        </div>
+        <div class="bars-x"><span>Oct 31</span><span>Nov 7</span><span>Nov 14</span><span>Nov 21</span></div>
+      </div>
+    </div>
+
+    <div class="two-photos">
+      <figure class="photo" data-photo="img/dashboard-before.png">
+        <div class="ph">Dashboard: a run before tuning (13° off)<small>screenshot coming soon</small></div>
+      </figure>
+      <figure class="photo" data-photo="img/dashboard-after.png">
+        <div class="ph">Dashboard: a group of runs after tuning<small>screenshot coming soon</small></div>
+      </figure>
+    </div>
+    <p style="color:var(--ink-2);margin-top:18px">All this testing also helped us choose which of our two robots to bring to competition: we compared the same move on both robots and picked the one that stayed closer to target.</p>
+  </div>
+</section>
+
+<!-- ============ MISSIONS ============ -->
+<section class="alt" id="missions">
+  <div class="wrap">
+    <p class="kicker">Robot game</p>
+    <h2>Missions we worked on</h2>
+    <p class="sub">Each group owned a set of missions near each other on the field, so they could share a trip.</p>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>Missions</th><th>Group</th><th>What made it hard</th><th>What we changed</th></tr></thead>
+        <tbody>
+          <tr><td>1, 2, 3 (incl. Flip the Rock)</td><td>Charles &amp; Max</td><td>Speeding up too fast turned the robot toward the wall; Flip the Rock needs to hit a small hole.</td><td>Tuned speed and acceleration; gyro heading correction.</td></tr>
+          <tr><td>4, 5</td><td>Missions 4–5 group</td><td>The attachment would not catch the leaves; the robot drifted.</td><td>Added more axles to catch the leaves; gyro heading correction.</td></tr>
+          <tr><td>8, 9 (research platform)</td><td>Michael &amp; Evan</td><td>A two-motor arm stalled lifting the platform.</td><td>Switched to a passive hinged lever the robot drives into.</td></tr>
+          <tr><td>12</td><td>Mission 12 group</td><td>Seeds falling; the red circle kept slipping out of the arm.</td><td>A small crate to catch the seeds and a small arm for the red circle.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TEAM ============ -->
+<section id="team">
+  <div class="wrap">
+    <p class="kicker">Who we are</p>
+    <h2>The team</h2>
+    <p class="sub">We are a FIRST LEGO League team at the Westchester Development Center (WCDC) in Hartsdale, NY, coached by AI Future. We build with LEGO SPIKE Prime and program in Python with Pybricks.</p>
+    <div class="team">
+      <div class="member"><div class="av">C</div><b>Charles</b><span>Missions 1–3</span></div>
+      <div class="member"><div class="av">M</div><b>Max</b><span>Missions 1–3</span></div>
+      <div class="member"><div class="av">M</div><b>Michael</b><span>Missions 8–9 · first lifting arm</span></div>
+      <div class="member"><div class="av">E</div><b>Evan</b><span>Missions 8–9 · passive lever</span></div>
+      <div class="member"><div class="av">M</div><b>Millie</b><span>Drive straight: gyro + encoders</span></div>
+    </div>
+
+    <div style="margin-top:40px">
+      <blockquote>
+        Back in September, some of us didn't think we were good at building or coding. Now we can watch a run miss, tell each other what we saw, and figure out what to try next. When we saw those runs turn green again and again, it felt good. We could look at the robot and the code and say, “We know what we changed to make that happen.”
+        <cite>— The Wildfire Engineers</cite>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><b style="color:#fff">🔥 Wildfire Engineers</b> · FIRST LEGO League Challenge · BIOGLOW 2026–27 · Hartsdale, NY</div>
+    <div>Coached by <a href="https://aifuture.nyc">AI Future</a></div>
+  </div>
+</footer>
+
+<script>
+  // Photo slots: if img/<name> exists, show it; otherwise keep the placeholder.
+  document.querySelectorAll('.photo[data-photo]').forEach(function (fig) {
+    var src = fig.getAttribute('data-photo');
+    var label = fig.querySelector('.ph');
+    var img = new Image();
+    img.onload = function () {
+      img.alt = label ? label.firstChild.textContent.trim() : '';
+      img.loading = 'lazy';
+      if (label) label.replaceWith(img); else fig.prepend(img);
+    };
+    img.src = src;
+  });
+</script>
+</body>
+</html>

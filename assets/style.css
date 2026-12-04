@@ -1,0 +1,124 @@
+/* Wildfire Engineers · FLL BIOGLOW 2026-27 */
+:root{
+  --ink:#1b1410; --ink-2:#4a3d35; --muted:#7a6a5f;
+  --paper:#fbf6ef; --card:#ffffff; --line:rgba(27,20,16,.10);
+  --ember:#e2531b; --ember-dark:#b23d0f; --flame:#f6a623; --ash:#2b211c;
+  --green:#2f9e5b; --yellow:#e7b416; --red:#d64535;
+  --r:14px;
+}
+*{ box-sizing:border-box; }
+html{ scroll-behavior:smooth; }
+body{ margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif; background:var(--paper); color:var(--ink); line-height:1.6; }
+img{ max-width:100%; display:block; }
+a{ color:var(--ember-dark); }
+
+/* nav */
+.nav{ position:sticky; top:0; z-index:10; background:rgba(43,33,28,.94); backdrop-filter:blur(6px); }
+.nav-in{ max-width:1080px; margin:0 auto; padding:10px 20px; display:flex; align-items:center; gap:18px; }
+.brand{ display:flex; align-items:center; gap:10px; color:#fff; text-decoration:none; font-weight:800; letter-spacing:.01em; }
+.brand .mark{ width:30px; height:30px; border-radius:8px; background:linear-gradient(160deg,var(--flame),var(--ember) 55%,var(--ember-dark)); display:grid; place-items:center; font-size:16px; }
+.nav-links{ margin-left:auto; display:flex; gap:16px; flex-wrap:wrap; }
+.nav-links a{ color:#f1e4d8; text-decoration:none; font-size:14px; }
+.nav-links a:hover{ color:var(--flame); }
+
+/* hero */
+.hero{ background:radial-gradient(1200px 500px at 80% -10%, rgba(246,166,35,.35), transparent 60%), linear-gradient(170deg,#3a2a22,var(--ash) 60%); color:#fff; }
+.hero-in{ max-width:1080px; margin:0 auto; padding:72px 20px 64px; display:grid; grid-template-columns:1.15fr .85fr; gap:40px; align-items:center; }
+.eyebrow{ text-transform:uppercase; letter-spacing:.14em; font-size:12px; color:var(--flame); font-weight:700; margin:0 0 10px; }
+.hero h1{ font-size:clamp(36px,6vw,60px); line-height:1.02; margin:0 0 16px; }
+.hero h1 span{ background:linear-gradient(90deg,var(--flame),var(--ember)); -webkit-background-clip:text; background-clip:text; color:transparent; }
+.hero p.lead{ font-size:18px; color:#ead9cb; margin:0 0 24px; max-width:34em; }
+.chips{ display:flex; flex-wrap:wrap; gap:8px; }
+.chip{ font-size:13px; padding:6px 12px; border-radius:999px; background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.16); color:#f6ebe1; }
+.btn{ display:inline-block; padding:12px 18px; border-radius:10px; background:var(--ember); color:#fff; font-weight:700; text-decoration:none; margin:22px 8px 0 0; }
+.btn.ghost{ background:transparent; border:1px solid rgba(255,255,255,.3); }
+
+/* sections */
+section{ padding:64px 20px; }
+.wrap{ max-width:1080px; margin:0 auto; }
+.narrow{ max-width:760px; }
+h2{ font-size:clamp(26px,3.6vw,36px); line-height:1.15; margin:0 0 12px; }
+h3{ font-size:20px; margin:0 0 8px; }
+.kicker{ color:var(--ember-dark); font-weight:700; text-transform:uppercase; letter-spacing:.12em; font-size:12px; margin:0 0 8px; }
+.sub{ color:var(--ink-2); font-size:17px; margin:0 0 28px; max-width:44em; }
+.alt{ background:#f3eadf; }
+
+/* stats */
+.stats{ display:grid; grid-template-columns:repeat(4,1fr); gap:14px; }
+.stat{ background:var(--card); border:1px solid var(--line); border-radius:var(--r); padding:18px; }
+.stat b{ display:block; font-size:30px; line-height:1.1; color:var(--ember-dark); }
+.stat span{ font-size:14px; color:var(--ink-2); }
+
+/* story chapters */
+.chapter{ display:grid; grid-template-columns:1fr 1fr; gap:36px; align-items:center; padding:36px 0; border-top:1px solid var(--line); }
+.chapter:first-of-type{ border-top:0; }
+.chapter.flip .text{ order:2; }
+.chapter .num{ display:inline-grid; place-items:center; width:34px; height:34px; border-radius:50%; background:var(--ember); color:#fff; font-weight:800; font-size:15px; margin-bottom:10px; }
+.chapter .q{ font-size:22px; font-weight:800; line-height:1.25; margin:0 0 10px; }
+.chapter p{ color:var(--ink-2); margin:0 0 10px; }
+.who{ font-size:13px; color:var(--muted); margin-top:6px; }
+.next{ font-style:italic; color:var(--ember-dark); }
+
+/* photo slots: real <img> once photos arrive, placeholder until then */
+.photo{ margin:0; }
+.photo img{ border-radius:var(--r); border:1px solid var(--line); width:100%; aspect-ratio:4/3; object-fit:cover; background:#eee; }
+.photo .ph{ aspect-ratio:4/3; border-radius:var(--r); border:2px dashed rgba(178,61,15,.35); background:repeating-linear-gradient(135deg,#fff7ef 0 14px,#fbeee2 14px 28px); display:grid; place-items:center; text-align:center; padding:20px; color:var(--ember-dark); font-weight:600; font-size:15px; }
+.photo .ph small{ display:block; font-weight:400; color:var(--muted); margin-top:6px; font-size:13px; }
+.photo figcaption{ font-size:14px; color:var(--muted); margin-top:8px; }
+.two-photos{ display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+
+/* attachment compare */
+.compare{ display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:8px; }
+.card{ background:var(--card); border:1px solid var(--line); border-radius:var(--r); padding:20px; }
+.card .tag{ display:inline-block; font-size:12px; font-weight:700; padding:3px 9px; border-radius:999px; margin-bottom:10px; }
+.tag.no{ background:#fde3df; color:var(--red); }
+.tag.yes{ background:#dcf3e4; color:var(--green); }
+.card p{ margin:0 0 8px; color:var(--ink-2); }
+
+/* data */
+.big-compare{ display:grid; grid-template-columns:1fr auto 1fr; gap:18px; align-items:center; margin:8px 0 28px; }
+.reading{ background:var(--card); border:1px solid var(--line); border-radius:var(--r); padding:22px; text-align:center; }
+.reading b{ display:block; font-size:44px; line-height:1; margin:6px 0; }
+.reading.before b{ color:var(--red); }
+.reading.after b{ color:var(--green); }
+.reading span{ font-size:14px; color:var(--ink-2); }
+.arrow{ font-size:34px; color:var(--ember); }
+.defs{ display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-bottom:24px; }
+.legend{ display:flex; flex-wrap:wrap; gap:10px; margin:10px 0 0; }
+.legend div{ display:flex; align-items:center; gap:8px; background:var(--card); border:1px solid var(--line); border-radius:10px; padding:8px 12px; font-size:14px; }
+.dot{ width:14px; height:14px; border-radius:50%; flex:none; }
+.bars{ display:flex; align-items:flex-end; gap:10px; height:150px; margin-top:16px; }
+.bars div{ flex:1; background:linear-gradient(180deg,var(--flame),var(--ember)); border-radius:8px 8px 0 0; position:relative; }
+.bars div span{ position:absolute; top:-22px; left:0; right:0; text-align:center; font-weight:700; font-size:14px; }
+.bars-x{ display:flex; gap:10px; margin-top:6px; }
+.bars-x span{ flex:1; text-align:center; font-size:13px; color:var(--muted); }
+
+/* missions table */
+table{ width:100%; border-collapse:collapse; background:var(--card); border-radius:var(--r); overflow:hidden; border:1px solid var(--line); }
+th,td{ text-align:left; padding:12px 14px; border-bottom:1px solid var(--line); vertical-align:top; font-size:15px; }
+th{ background:#f7efe6; font-size:13px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); }
+tr:last-child td{ border-bottom:0; }
+.tablewrap{ overflow-x:auto; }
+
+/* team */
+.team{ display:grid; grid-template-columns:repeat(auto-fill,minmax(170px,1fr)); gap:14px; }
+.member{ background:var(--card); border:1px solid var(--line); border-radius:var(--r); padding:16px; }
+.member .av{ width:46px; height:46px; border-radius:50%; background:linear-gradient(160deg,var(--flame),var(--ember)); color:#fff; display:grid; place-items:center; font-weight:800; font-size:18px; margin-bottom:10px; }
+.member b{ display:block; }
+.member span{ font-size:14px; color:var(--ink-2); }
+
+blockquote{ margin:0; padding:22px 26px; background:var(--ash); color:#f6ebe1; border-radius:var(--r); font-size:19px; line-height:1.55; border-left:6px solid var(--flame); }
+blockquote cite{ display:block; margin-top:12px; font-size:14px; color:var(--flame); font-style:normal; }
+
+footer{ background:var(--ash); color:#cdbcae; padding:36px 20px; font-size:14px; }
+footer .wrap{ display:flex; flex-wrap:wrap; gap:12px 28px; justify-content:space-between; }
+footer a{ color:var(--flame); }
+
+@media (max-width:820px){
+  .hero-in,.chapter,.compare,.defs,.two-photos{ grid-template-columns:1fr; }
+  .chapter.flip .text{ order:0; }
+  .stats{ grid-template-columns:1fr 1fr; }
+  .big-compare{ grid-template-columns:1fr; }
+  .arrow{ transform:rotate(90deg); justify-self:center; }
+  .nav-links{ display:none; }
+}
