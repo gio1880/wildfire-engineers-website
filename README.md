@@ -14,7 +14,7 @@ that show faces (FLL face consent not yet confirmed for this team).
 Animated SVG diagrams (plain SVG, no scripts) in `img/diagrams/`. Each one sits next to a part of the story:
 `field-plan` (red/blue sides, trips), `aligner` (front aligner centering the robot), `lever` (motor arm vs passive lever),
 `drift` (with/without gyro correction), `homing` (timed move vs home first), `accuracy-precision` (four targets).
-They are drawings, not to scale. Mission spots on `field-plan` are not the real BIOGLOW layout.
+They are drawings. `field-plan` traces the mission spots from the official BIOGLOW Robot Game Rulebook map (p. 8; left launch = red, right launch = blue, p. 6). Mission-to-run links come from the WCDC code comments: Run B = M1, Run A = M2, Run C = M3, Run D = M4 + M5.
 After changing `assets/style.css`, bump `?v=` on its link in `index.html` so browsers load the new file.
 
 ## Adding photos (no code changes needed)
