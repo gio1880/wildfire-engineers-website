@@ -9,7 +9,18 @@ Rubric Review", 2026-11-21) and the run data in `Desktop\FLL Robot Code\WCDC Cod
 Parent OK for the website: Giovanny, 2026-12-04. Names: **first names only**. Faces: ask Giovanny before adding photos
 that show faces (FLL face consent not yet confirmed for this team).
 
+## Diagrams
+
+Animated SVG diagrams (plain SVG, no scripts) in `img/diagrams/`. Each one sits next to a part of the story:
+`field-plan` (red/blue sides, trips), `aligner` (front aligner centering the robot), `lever` (motor arm vs passive lever),
+`drift` (with/without gyro correction), `homing` (timed move vs home first), `accuracy-precision` (four targets).
+They are drawings, not to scale. Mission spots on `field-plan` are not the real BIOGLOW layout.
+After changing `assets/style.css`, bump `?v=` on its link in `index.html` so browsers load the new file.
+
 ## Adding photos (no code changes needed)
+
+The hero photo shows a "coming soon" box until it exists. Every other photo slot is **hidden** until its file exists:
+the dashboard screenshots appear in the data section, and the rest fill a "Photos" gallery that appears on its own.
 
 Drop a file into `img/` with one of these exact names and it replaces the dashed placeholder automatically:
 

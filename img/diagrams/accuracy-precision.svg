@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" font-family="system-ui,Segoe UI,Arial,sans-serif">
+  <title>Four targets showing accuracy versus precision</title>
+  <defs>
+    <g id="target">
+      <circle r="78" fill="#fff" stroke="#2b211c" stroke-opacity=".25" stroke-width="2"/>
+      <circle r="52" fill="none" stroke="#2b211c" stroke-opacity=".25" stroke-width="2"/>
+      <circle r="26" fill="#dcf3e4" stroke="#2f9e5b" stroke-width="2"/>
+      <circle r="4" fill="#2f9e5b"/>
+    </g>
+  </defs>
+  <rect width="600" height="450" fill="#fbf6ef"/>
+  <text x="300" y="28" text-anchor="middle" font-size="13" font-weight="700" fill="#7a6a5f">EACH DOT = ONE RUN · CENTER = WHAT WE ASKED FOR</text>
+
+  <!-- top-left: precise, not accurate -->
+  <use href="#target" x="150" y="130"/>
+  <g fill="#e7b416" stroke="#2b211c" stroke-width="1.5">
+    <circle cx="190" cy="92" r="6"/><circle cx="198" cy="100" r="6"/><circle cx="186" cy="104" r="6"/><circle cx="196" cy="88" r="6"/><circle cx="202" cy="96" r="6"/>
+  </g>
+  <text x="150" y="232" text-anchor="middle" font-size="15" font-weight="800" fill="#2b211c">Precise, not accurate</text>
+  <text x="150" y="250" text-anchor="middle" font-size="12" fill="#4a3d35">close together, but off target</text>
+
+  <!-- top-right: accurate and precise -->
+  <use href="#target" x="450" y="130"/>
+  <g fill="#2f9e5b" stroke="#2b211c" stroke-width="1.5">
+    <circle cx="446" cy="127" r="6"/><circle cx="454" cy="133" r="6"/><circle cx="450" cy="124" r="6"/><circle cx="444" cy="135" r="6"/><circle cx="456" cy="126" r="6"/>
+  </g>
+  <text x="450" y="232" text-anchor="middle" font-size="15" font-weight="800" fill="#2f9e5b">Accurate AND precise ✓</text>
+  <text x="450" y="250" text-anchor="middle" font-size="12" fill="#4a3d35">on target, run after run: our goal</text>
+
+  <!-- bottom-left: accurate on average, not precise -->
+  <use href="#target" x="150" y="345"/>
+  <g fill="#e7b416" stroke="#2b211c" stroke-width="1.5">
+    <circle cx="112" cy="320" r="6"/><circle cx="190" cy="330" r="6"/><circle cx="140" cy="395" r="6"/><circle cx="178" cy="380" r="6"/><circle cx="150" cy="340" r="6"/>
+  </g>
+  <text x="150" y="440" text-anchor="middle" font-size="15" font-weight="800" fill="#2b211c">One good run ≠ consistent</text>
+
+  <!-- bottom-right: neither -->
+  <use href="#target" x="450" y="345"/>
+  <g fill="#d64535" stroke="#2b211c" stroke-width="1.5">
+    <circle cx="398" cy="300" r="6"/><circle cx="500" cy="318" r="6"/><circle cx="420" cy="398" r="6"/><circle cx="510" cy="378" r="6"/><circle cx="470" cy="290" r="6"/>
+  </g>
+  <text x="450" y="440" text-anchor="middle" font-size="15" font-weight="800" fill="#d64535">Neither</text>
+</svg>

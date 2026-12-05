@@ -8,7 +8,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:title" content="Wildfire Engineers · FIRST LEGO League" />
 <meta property="og:description" content="How we turned a whole field into a plan, and a drifting robot into one that drives straight." />
-<link rel="stylesheet" href="assets/style.css" />
+<link rel="stylesheet" href="assets/style.css?v=2" />
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔥</text></svg>" />
 </head>
 <body>
@@ -75,8 +75,9 @@
         <p>We built <b>two robots</b> so one group could work on red while the other worked on blue.</p>
         <p class="next">But would the same plan work when we showed up at competition?</p>
       </div>
-      <figure class="photo" data-photo="img/field-red-blue.jpg">
-        <div class="ph">The field split into red and blue sides<small>photo or drawing coming soon</small></div>
+      <figure class="diagram">
+        <img src="img/diagrams/field-plan.svg" alt="The field split into a red side and a blue side, with trips planned from each launch area" />
+        <figcaption>Each robot owns one side. Trip 1 groups the missions closest to launch: one arm pushes, the other pulls.</figcaption>
       </figure>
     </div>
 
@@ -84,16 +85,17 @@
       <div class="text">
         <span class="num">2</span>
         <p class="q">The advice that made us test on three fields</p>
-        <p>We got that question from last year's Tidal Engineers. They told us their robot worked well in practice, but their competition scores did not show what they had been seeing at home. That stuck with us.</p>
+        <p>We got that question from the Tidal Engineers. They told us their robot worked well in practice, but their competition scores did not show what they had been seeing at home. That stuck with us.</p>
         <p>So we tested on <b>three fields</b>: at our center, at home, and at another center. What we took away: <b>leave room for error.</b> If the robot has to land in exactly the right spot every time, a small difference can throw off the rest of the run.</p>
         <p>That is why we put an <b>aligner</b> on the front. If the robot comes in a little too far left or right, it guides the robot toward the center of the mission model. We use it like a checkpoint: once the robot lines up again, it starts the next move from a spot we know.</p>
       </div>
-      <figure class="photo" data-photo="img/front-aligner.jpg">
-        <div class="ph">Front aligner lining up on a mission model<small>coming soon</small></div>
+      <figure class="diagram">
+        <img src="img/diagrams/aligner.svg" alt="Top view: the front aligner slides an off-center robot to the center of the mission model" />
+        <figcaption>The robot comes in a little off-center. The V-shaped aligner slides it to the middle, so the next move starts from a spot we know.</figcaption>
       </figure>
     </div>
 
-    <div class="chapter" id="attachments">
+    <div class="chapter stack" id="attachments">
       <div class="text">
         <span class="num">3</span>
         <p class="q">How do we lift the research platform?</p>
@@ -110,14 +112,10 @@
         </div>
         <p class="next" style="margin-top:14px">Even with the new lever, the robot still had to drive up to the platform straight.</p>
       </div>
-      <div class="two-photos">
-        <figure class="photo" data-photo="img/arm-v1-motor.jpg">
-          <div class="ph">Version 1: two-motor arm<small>coming soon</small></div>
-        </figure>
-        <figure class="photo" data-photo="img/arm-v2-lever.jpg">
-          <div class="ph">Version 2: passive lever<small>coming soon</small></div>
-        </figure>
-      </div>
+      <figure class="diagram">
+        <img src="img/diagrams/lever.svg" alt="Side view: the motor arm swings in a circle and stalls; the passive lever lifts the platform as the robot drives forward" />
+        <figcaption>Left: the motor arm swings in a circle and stalls. Right: the robot drives forward and the hinged lever lifts the platform.</figcaption>
+      </figure>
     </div>
 
     <div class="chapter flip">
@@ -130,8 +128,9 @@
         <p>We were working on different missions, but we kept running into the same problem: <b>how do we get the robot to drive straight?</b></p>
         <p>We used the <b>gyro</b> in the hub. It tells the robot which way it is facing. If the robot starts turning away from the heading we asked for, the drive code uses that reading to correct it. The <b>motor encoders</b> measure how far the wheels turn, so the robot knows how far it drove. We checked that by measuring how far it really moved on the field.</p>
       </div>
-      <figure class="photo" data-photo="img/hub-gyro-code.jpg">
-        <div class="ph">The hub and our Pybricks drive code<small>screenshot coming soon</small></div>
+      <figure class="diagram">
+        <img src="img/diagrams/drift.svg" alt="Top view: without heading correction the robot drifts and misses; with the gyro it steers back and hits the target" />
+        <figcaption>Without correction, a small drift adds up and the robot misses. With the gyro, the robot sees the drift and steers back.</figcaption>
       </figure>
     </div>
 
@@ -143,8 +142,9 @@
         <p>So at the start of a run, we bring each arm back to the same starting position. We call that <b>homing</b>. It gives us a starting point we can repeat.</p>
         <p>Our next step: tell the arm <b>what angle to go to</b> instead of how long to move.</p>
       </div>
-      <figure class="photo" data-photo="img/arm-homing.jpg">
-        <div class="ph">An arm returning to its home position<small>coming soon</small></div>
+      <figure class="diagram">
+        <img src="img/diagrams/homing.svg" alt="Two arms that start in different places end in different places after the same timed move; homing first makes them end in the same place" />
+        <figcaption>Same motor time, different starting spot, different ending. Homing first fixes that.</figcaption>
       </figure>
     </div>
   </div>
@@ -174,6 +174,11 @@
       </div>
     </div>
 
+    <figure class="diagram wide">
+      <img src="img/diagrams/accuracy-precision.svg" alt="Four targets showing accuracy versus precision" />
+      <figcaption>One great run shows accuracy. A tight group of runs on target shows accuracy <i>and</i> precision.</figcaption>
+    </figure>
+
     <div class="defs">
       <div class="card">
         <h3>How we read the colors</h3>
@@ -198,14 +203,26 @@
     </div>
 
     <div class="two-photos">
-      <figure class="photo" data-photo="img/dashboard-before.png">
-        <div class="ph">Dashboard: a run before tuning (13° off)<small>screenshot coming soon</small></div>
-      </figure>
-      <figure class="photo" data-photo="img/dashboard-after.png">
-        <div class="ph">Dashboard: a group of runs after tuning<small>screenshot coming soon</small></div>
-      </figure>
+      <figure class="photo optional" data-photo="img/dashboard-before.png"><figcaption>Dashboard: a run before tuning (13° off)</figcaption></figure>
+      <figure class="photo optional" data-photo="img/dashboard-after.png"><figcaption>Dashboard: a group of runs after tuning</figcaption></figure>
     </div>
     <p style="color:var(--ink-2);margin-top:18px">All this testing also helped us choose which of our two robots to bring to competition: we compared the same move on both robots and picked the one that stayed closer to target.</p>
+  </div>
+</section>
+
+<!-- ============ GALLERY (shows only once photos are in img/) ============ -->
+<section id="gallery" hidden>
+  <div class="wrap">
+    <p class="kicker">Photos</p>
+    <h2>Our robots up close</h2>
+    <div class="gallery">
+      <figure class="photo optional" data-photo="img/front-aligner.jpg"><figcaption>Front aligner lining up on a mission model</figcaption></figure>
+      <figure class="photo optional" data-photo="img/arm-v1-motor.jpg"><figcaption>Version 1: the two-motor arm</figcaption></figure>
+      <figure class="photo optional" data-photo="img/arm-v2-lever.jpg"><figcaption>Version 2: the passive lever</figcaption></figure>
+      <figure class="photo optional" data-photo="img/hub-gyro-code.jpg"><figcaption>The hub and our Pybricks drive code</figcaption></figure>
+      <figure class="photo optional" data-photo="img/arm-homing.jpg"><figcaption>An arm in its home position</figcaption></figure>
+      <figure class="photo optional" data-photo="img/field-red-blue.jpg"><figcaption>Our field, red side and blue side</figcaption></figure>
+    </div>
   </div>
 </section>
 
@@ -260,17 +277,22 @@
 </footer>
 
 <script>
-  // Photo slots: if img/<name> exists, show it; otherwise keep the placeholder.
+  // Photo slots: if img/<name> exists, show it. Placeholders (.ph) stay if missing;
+  // .optional slots (no placeholder) stay hidden until their photo exists.
+  document.querySelectorAll('.photo.optional').forEach(function (f) { f.hidden = true; });
   document.querySelectorAll('.photo[data-photo]').forEach(function (fig) {
-    var src = fig.getAttribute('data-photo');
     var label = fig.querySelector('.ph');
+    var cap = fig.querySelector('figcaption');
     var img = new Image();
     img.onload = function () {
-      img.alt = label ? label.firstChild.textContent.trim() : '';
+      img.alt = (label ? label.firstChild.textContent : cap ? cap.textContent : '').trim();
       img.loading = 'lazy';
       if (label) label.replaceWith(img); else fig.prepend(img);
+      fig.hidden = false;
+      var sec = fig.closest('section[hidden]');
+      if (sec) sec.hidden = false;
     };
-    img.src = src;
+    img.src = fig.getAttribute('data-photo');
   });
 </script>
 </body>

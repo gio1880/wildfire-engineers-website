@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" font-family="system-ui,Segoe UI,Arial,sans-serif">
+  <title>Top view: the front aligner guides a robot that arrives off-center to the center of the mission model</title>
+  <rect width="600" height="450" fill="#fbf6ef"/>
+  <text x="20" y="30" font-size="13" font-weight="700" fill="#7a6a5f">TOP VIEW</text>
+
+  <!-- mission model + its front tab -->
+  <rect x="225" y="50" width="150" height="90" rx="10" fill="#2b211c"/>
+  <text x="300" y="100" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Mission model</text>
+  <rect x="286" y="140" width="28" height="22" rx="3" fill="#2b211c"/>
+
+  <!-- center line -->
+  <line x1="300" y1="168" x2="300" y2="440" stroke="#2f9e5b" stroke-width="2" stroke-dasharray="7 6"/>
+  <text x="306" y="434" font-size="12" font-weight="700" fill="#2f9e5b">center</text>
+
+  <!-- where the robot started (ghost) -->
+  <g transform="translate(345 385)" opacity=".28">
+    <rect x="-55" y="0" width="110" height="95" rx="10" fill="none" stroke="#d64535" stroke-width="2" stroke-dasharray="6 5"/>
+  </g>
+  <text x="408" y="400" font-size="13" font-weight="700" fill="#d64535">arrives a little</text>
+  <text x="408" y="417" font-size="13" font-weight="700" fill="#d64535">off-center</text>
+
+  <!-- robot with funnel aligner (origin = front center) -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="345 385; 345 215; 300 168; 300 168; 345 385" keyTimes="0; .45; .7; .95; 1" dur="5s" repeatCount="indefinite"/>
+    <rect x="-55" y="0" width="110" height="95" rx="10" fill="#e2531b"/>
+    <rect x="-66" y="14" width="11" height="30" rx="3" fill="#2b211c"/><rect x="55" y="14" width="11" height="30" rx="3" fill="#2b211c"/>
+    <rect x="-66" y="55" width="11" height="30" rx="3" fill="#2b211c"/><rect x="55" y="55" width="11" height="30" rx="3" fill="#2b211c"/>
+    <rect x="-20" y="35" width="40" height="30" rx="5" fill="#fff" fill-opacity=".85"/>
+    <!-- funnel -->
+    <path d="M-62 -26 L-18 0 M62 -26 L18 0" stroke="#f6a623" stroke-width="7" stroke-linecap="round"/>
+    <line x1="-18" y1="0" x2="18" y2="0" stroke="#f6a623" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <text x="70" y="250" font-size="14" font-weight="800" fill="#b23d0f">Front aligner</text>
+  <text x="70" y="268" font-size="13" fill="#4a3d35">a V-shaped guide</text>
+  <text x="70" y="286" font-size="13" fill="#4a3d35">slides the robot</text>
+  <text x="70" y="304" font-size="13" fill="#4a3d35">toward the center</text>
+
+  <!-- checkpoint badge appears when lined up -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.68;.72;.95;1" dur="5s" repeatCount="indefinite"/>
+    <rect x="395" y="150" width="185" height="56" rx="12" fill="#2f9e5b"/>
+    <text x="487" y="174" text-anchor="middle" font-size="15" font-weight="800" fill="#fff">✓ Lined up</text>
+    <text x="487" y="194" text-anchor="middle" font-size="12" fill="#fff">checkpoint: next move starts here</text>
+  </g>
+</svg>
