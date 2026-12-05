@@ -1,5 +1,7 @@
 # Wildfire Engineers — FLL team website (WCDC, Hartsdale)
 
+No AI Future name or links on the site (Giovanny, 2026-12-04).
+
 Static site, no build step: open `index.html` in a browser. Styles in `assets/style.css`.
 Content comes from the team's Robot Design script (Google Doc "Wildfire Engineers · Robot Design Presentation and
 Rubric Review", 2026-11-21) and the run data in `Desktop\FLL Robot Code\WCDC Code\robot-data` (466 runs, Oct 31 – Nov 21).
@@ -27,9 +29,9 @@ Resize to ~1600 px wide before adding (keeps the repo small). Landscape 4:3 fits
 
 ## Still to confirm (from the script's own notes)
 
-- Last year's team name is **Titan Engineers**.
+- ~~Last year's team name~~ confirmed **Tidal Engineers** (2026-12-04).
 - **0.002°** is in degrees and is the same heading-error measure as the **13°** reading.
 - Which dashboard score the red "below 75%" means.
 - Which robot was picked for competition and what the comparison showed (page says it generally).
 - Names for the Missions 4–5 and Mission 12 groups, and the team's FLL team number.
-- "Millie" (script) vs "Milly" (hub roster) — spelling.
+- ~~Spelling~~ confirmed **Milly** (2026-12-04).
