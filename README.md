@@ -42,7 +42,8 @@ Resize to ~1600 px wide before adding (keeps the repo small). Landscape 4:3 fits
 From the Drive folder "WCDC Lego Robotics/Wildfire Engineers" (IMG_1503–1657, Dec 2026), cropped to 1600×1200 (hero 1200×1500):
 hero-team-robot = IMG_1529 · robot-base-top = 1514 · attachments-table = 1503 · attachment-check = 1518 ·
 run-setup-field = 1580 · launch-attachment = 1609 · robot-ready = 1625 · launch-lineup = 1645 · showing-attachment = 1538.
-The six technical slots in the table above (aligner, arm v1/v2, hub code, homing, field) are still empty.
+hub-gyro-code = 1513 (hub only; caption changed, no code shown) · field-red-blue = 1577 (field only; caption changed).
+Still empty: front-aligner, arm-v1-motor, arm-v2-lever, arm-homing (need someone who knows which attachment is which).
 
 ## Still to confirm (from the script's own notes)
 
