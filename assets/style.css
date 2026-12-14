@@ -64,6 +64,7 @@ h3{ font-size:20px; margin:0 0 8px; }
 /* photo slots: real <img> once photos arrive, placeholder until then */
 .photo{ margin:0; }
 .photo img{ border-radius:var(--r); border:1px solid var(--line); width:100%; aspect-ratio:4/3; object-fit:cover; background:#eee; }
+.hero-photo img{ aspect-ratio:4/5; }
 .photo .ph{ aspect-ratio:4/3; border-radius:var(--r); border:2px dashed rgba(178,61,15,.35); background:repeating-linear-gradient(135deg,#fff7ef 0 14px,#fbeee2 14px 28px); display:grid; place-items:center; text-align:center; padding:20px; color:var(--ember-dark); font-weight:600; font-size:15px; }
 .photo .ph small{ display:block; font-weight:400; color:var(--muted); margin-top:6px; font-size:13px; }
 .photo figcaption{ font-size:14px; color:var(--muted); margin-top:8px; }

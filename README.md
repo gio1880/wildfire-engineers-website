@@ -6,8 +6,7 @@ Static site, no build step: open `index.html` in a browser. Styles in `assets/st
 Content comes from the team's Robot Design script (Google Doc "Wildfire Engineers · Robot Design Presentation and
 Rubric Review", 2026-11-21) and the run data in `Desktop\FLL Robot Code\WCDC Code\robot-data` (466 runs, Oct 31 – Nov 21).
 
-Parent OK for the website: Giovanny, 2026-12-04. Names: **first names only**. Faces: ask Giovanny before adding photos
-that show faces (FLL face consent not yet confirmed for this team).
+Parent OK for the website: Giovanny, 2026-12-04. Names: **first names only**. Faces: **OK** (Giovanny, 2026-12-14).
 
 ## Diagrams
 
@@ -37,6 +36,13 @@ Drop a file into `img/` with one of these exact names and it replaces the dashed
 | `img/dashboard-after.png` | Dashboard screenshot: a group of runs after tuning |
 
 Resize to ~1600 px wide before adding (keeps the repo small). Landscape 4:3 fits best.
+
+## Photos in use (2026-12-14)
+
+From the Drive folder "WCDC Lego Robotics/Wildfire Engineers" (IMG_1503–1657, Dec 2026), cropped to 1600×1200 (hero 1200×1500):
+hero-team-robot = IMG_1529 · robot-base-top = 1514 · attachments-table = 1503 · attachment-check = 1518 ·
+run-setup-field = 1580 · launch-attachment = 1609 · robot-ready = 1625 · launch-lineup = 1645 · showing-attachment = 1538.
+The six technical slots in the table above (aligner, arm v1/v2, hub code, homing, field) are still empty.
 
 ## Still to confirm (from the script's own notes)
 
