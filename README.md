@@ -50,5 +50,5 @@ Added December 21: hero-tree.webp (painted tree from the poster with the base ro
 all cropped from the same folder's December pictures used on the mechanical poster.
 
 Added December 22: 3D models beside the real photos. `img/*-3d.webp`, `img/*-on-robot.webp` and `img/robot-3d*.webp` are used in the Branches
-view (Real photos / 3D on the robot switch) and the Builds section. Made with AI help from the team's photos with LDraw parts;
-arm angles, some connectors and undersides are estimated. The page says so under the Builds pictures. Keep that credit line.
+view (Real photos / 3D on the robot switch) and the Builds section. Based on the team's photos with LDraw parts;
+arm angles, some connectors and undersides are estimated.
