@@ -77,7 +77,7 @@ const errors = [
   .08,.21,.65,.44,.24,-.37,-.29,-2.88,.63,-.06,.33,-.07,-1.23,.18,-.36
 ];
 const trial = document.querySelector('#trial');
-const output = document.querySelector('output');
+const output = document.querySelector('output[for="trial"]');
 const dots = document.querySelector('#dots');
 const chart = dots.ownerSVGElement;
 const grade = value => Math.abs(value) <= 1 ? 0 : Math.abs(value) <= 2.5 ? 1 : 2;

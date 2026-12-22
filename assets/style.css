@@ -302,3 +302,94 @@ dialog[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
   #stage pre{font-size:13px;padding:8px}
   .toolbar,.controls{padding-block:3px}
 }
+
+/* ===== forest theme (2026-12-21): matches the team's tree posters ===== */
+:root{--ink:#FBEBD6;--dark:#1a0b07;--orange:#ff7a2f;--rust:#FFB765;--gray:#e2c3a2;--line:#5d2f1b;--paper:#24100a;--card:#F7E6C8;--bark:#3a1a0e;
+  --display:700 1em/1.05 "Trebuchet MS","Segoe UI",Verdana,sans-serif}
+.brand,h1,h2,.stats b,.traces b{text-transform:none;letter-spacing:-.02em}
+.brand{font-size:23px}
+article:nth-of-type(even){background:#2e140c}
+.copy p,.copy blockquote,td{color:#f0d9bd}
+.copy b,.copy p.take,.copy blockquote{color:#fff3dc}
+.copy h2{font-size:clamp(34px,3.5vw,54px)}
+h2{font-size:clamp(38px,4vw,58px)}
+.copy p.credit{font-size:15px;color:var(--rust);font-weight:600}
+.hero{background:radial-gradient(ellipse 60% 90% at 74% 50%,#a83c0e 0%,#4a1a0b 48%,transparent 90%),#1a0b07}
+.hero .wrap{grid-template-columns:45% 55%;padding-block:0}
+.intro{padding-block:48px}
+.intro p{color:#f0d9bd}.intro p b{color:#fff3dc}
+h1 em{font-style:normal}
+h1{font-size:clamp(58px,6.9vw,104px);line-height:.98;letter-spacing:-.035em;margin:20px 0 22px}
+.machine.tree{width:112%;margin:0 0 0 -2%;align-self:end}
+.machine.tree>svg{display:block;-webkit-mask-image:radial-gradient(ellipse 51% 62% at 50% 52%,#000 72%,transparent);mask-image:radial-gradient(ellipse 51% 62% at 50% 52%,#000 72%,transparent)}
+.scar{fill:#FFF3DC;font:600 38px Inter,Arial,sans-serif}.scar .big{font:700 124px "Trebuchet MS",sans-serif}
+.stats{background:#140805;border-color:#5d2f1b}
+.stats .wrap>div{color:#f0d9bd}
+.chapters a:hover,.chapters [aria-current]{color:#fff3dc}
+.primary{background:#ff8a3c;color:#1a0b07}.primary:hover{background:#ffa35f}
+/* cards stay light, like the poster */
+.diagram,.panel,.photo{background:var(--card);border:0;color:var(--bark);box-shadow:0 14px 34px #0006}
+.diagram>svg>rect:first-of-type{fill:var(--card)}
+.diagram figcaption,.photo figcaption{border-color:#d9bd93;color:#5b3521}
+.diagram button{border-color:#c39d6e;color:#5b3521}.diagram button:hover{background:#fff3dc}
+.panel figcaption,.chart label{color:var(--bark)}
+.panel figcaption{border-color:#d9bd93;padding-bottom:14px}
+.panel figcaption span,.traces span,.panel small{color:#6d452c}
+.panel .chart label,.panel output{color:var(--bark)}
+.key b{width:9.6em}.key li{color:#f0d9bd}
+.key li span,.key li:nth-child(1) span{background:#9BE08F}.key li:nth-child(2) span{background:#FFC247}.key li:nth-child(3) span{background:#ff5a3c}
+.key li.none span{background:none;border:2px solid #d9b999}
+.key li:last-child:not(.none) span{background:#ff5a3c}
+pre{background:#120604;color:#FBEBD6;border:1px solid #5d2f1b;font-size:clamp(14px,1.15vw,19px)}
+code strong{color:#FFB765}code em{color:#9BE08F}code del{color:#ff8d76;text-decoration-thickness:2px}
+thead{background:#140805;color:#fff3dc}td a{color:var(--rust)}
+footer{background:#140805}
+.skip{color:#1a0b07}
+.panel .explain{margin-top:16px;padding:14px 16px;background:#fff6e4;border-left:4px solid #c2410c;color:var(--bark);font-size:17px;line-height:1.45}
+.panel pre{margin-top:18px}
+dl{margin:16px 0 0}dl div{display:flex;justify-content:space-between;gap:16px;padding:10px 2px;border-bottom:1px solid #d9bd93;font-size:17px}
+dt{color:#5b3521}dd{margin:0;font-weight:700}dl .bad dd{color:#b3260c}
+.branchcards{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.branchcards li{grid-column:span 2;background:var(--card);color:#4b2817;border-radius:11px;overflow:hidden;font-size:15px;line-height:1.38}
+.branchcards li:nth-child(n+4){grid-column:span 3}
+.branchcards img{width:100%;height:170px;object-fit:cover}
+.branchcards div{padding:12px 14px 14px}
+.branchcards b{display:block;font:700 20px "Trebuchet MS",sans-serif;color:#A62B0D}
+.branchcards span{display:block;font-weight:700;margin:2px 0 5px}
+.codetree{border-radius:0;overflow:visible}.codetree svg{width:100%;max-height:620px}.codetree figcaption{justify-content:center;color:#f0d9bd}
+.codewalk ol{margin:14px 0 0;padding:0;list-style:none;counter-reset:n;background:#120604;border-radius:9px;padding:8px}
+.codewalk button{display:block;width:100%;text-align:left;padding:7px 12px;border-radius:6px;color:#FBEBD6;font:600 clamp(13px,1.15vw,17px)/1.4 Plex,Consolas,monospace;overflow-wrap:anywhere}
+.codewalk button:before{counter-increment:n;content:counter(n);display:inline-block;width:2em;color:#c08e66}
+.codewalk button:hover{background:#3a1a0e}.codewalk button[aria-pressed=true]{background:#8a3410;color:#fff}
+.codewalk button[aria-pressed=true]:before{color:#ffe0bd}
+.codewalk .explain{min-height:5.2em}
+.rings{padding:clamp(16px,2vw,28px)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.filters button{border:1px solid #b98d5c;border-radius:20px;padding:6px 14px;font-size:14px;font-weight:600;color:#5b3521}
+.filters button[aria-pressed=true]{background:#8a3410;color:#fff;border-color:#8a3410}
+#ring-chart{width:100%;max-height:560px;margin:auto;cursor:crosshair}
+#ring-chart .dim{opacity:.13}
+.rings label{display:block;font-weight:700;font-size:15px;min-height:1.6em;text-align:center}.rings output{font:600 15px Inter,sans-serif}
+.rings input{width:100%;height:28px;accent-color:#bf400d}
+.bars{margin-top:20px;display:grid;gap:14px}.bars>div{display:grid;grid-template-columns:4em 1fr 3.4em;gap:12px;align-items:center;font-weight:700;font-size:18px}
+.bars i{height:44px;width:var(--w);background:#2f8a4a;border-radius:4px}.bars i.slow{background:#c9341a}.bars b{font-size:22px}
+.fix small{display:block;margin-top:12px}
+.share{display:flex;gap:4px;margin-top:20px}.share i{height:52px;flex:var(--w);background:#c9341a;border-radius:4px}.share .rest{background:#c39d6e}
+.sharelab{display:flex;justify-content:space-between;margin-top:8px;font-size:17px}
+#stage .copy h2{font-size:clamp(34px,min(3.7vw,7vh),70px)}
+#stage #ring-chart{max-height:calc(100dvh - 376px)}
+#stage .codetree svg{max-height:calc(100dvh - 210px)}
+#stage .branchcards img{height:clamp(90px,19vh,230px)}
+#stage pre{font-size:clamp(14px,min(1.2vw,2.2vh),21px)}
+#stage .codewalk button{padding-block:clamp(2px,.7vh,8px)}
+@media(max-width:1200px){.branchcards li,.branchcards li:nth-child(n+4){grid-column:span 3}.branchcards li:last-child{grid-column:1/-1}}
+@media(max-width:760px){
+  .hero .wrap{padding:0}.intro{padding-block:34px 0}.machine.tree{width:112%;max-width:none;margin:0 -6%}
+  h1{font-size:clamp(50px,14.5vw,84px)}
+  .copy h2,#stage h2,#stage .copy h2{font-size:32px}
+  .branchcards img{height:130px}.branchcards{gap:10px}.branchcards li{font-size:14px}
+  .codewalk .explain{min-height:6.6em}
+  #stage #ring-chart{max-height:none}
+  .sharelab{font-size:15px}
+}
+@media(max-width:430px){.brand{font-size:18px;gap:7px}}

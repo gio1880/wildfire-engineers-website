@@ -3,14 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#0b1015">
-<title>Wildfire Engineers · Robot Design | FIRST LEGO League</title>
-<meta name="description" content="Follow the Wildfire Engineers from field strategy to robot testing in Hartsdale, NY. See the mechanisms, Pybricks code and data behind our BIOGLOW runs.">
-<meta property="og:title" content="Wildfire Engineers · FIRST LEGO League">
-<meta property="og:description" content="Two robots, three fields and 792 recorded runs. See what our team learned.">
+<meta name="theme-color" content="#1a0b07">
+<title>Wild Fire Engineers · Robot Design | FIRST LEGO League</title>
+<meta name="description" content="Follow the Wild Fire Engineers from field strategy to robot testing in Hartsdale, NY. See the mechanisms, Pybricks code and data behind our BIOGLOW runs.">
+<meta property="og:title" content="Wild Fire Engineers · FIRST LEGO League">
+<meta property="og:description" content="Two robots, three fields and 880 recorded runs. See what our team learned.">
 <link rel="icon" href="assets/flame.svg">
-<link rel="stylesheet" href="assets/style.css?v=4">
-<script src="assets/story.js?v=1" defer></script>
+<link rel="stylesheet" href="assets/style.css?v=7">
+<script src="assets/story.js?v=3" defer></script>
+<script src="assets/runs.js?v=1" defer></script>
+<script src="assets/forest.js?v=3" defer></script>
 </head>
 <body id="top">
 <svg xmlns="http://www.w3.org/2000/svg" hidden aria-hidden="true">
@@ -23,9 +25,10 @@
 <a class="skip" href="#story">Skip to robot story</a>
 <header class="mast">
   <div class="wrap">
-    <a class="brand" href="#top"><img src="assets/flame.svg" width="34" height="40" alt="">Wildfire Engineers</a>
+    <a class="brand" href="#top"><img src="assets/flame.svg" width="34" height="40" alt="">Wild Fire Engineers</a>
     <nav id="navigation" aria-label="Main">
       <a href="#story">Robot story</a>
+      <a href="#codebase">Our code</a>
       <a href="#data">Test data</a>
       <a href="#missions">Missions</a>
       <a href="#team">Team</a>
@@ -40,45 +43,15 @@
   <div class="wrap">
     <div class="intro">
       <div class="eyebrow"><i></i> FIRST LEGO League <span>/</span> BIOGLOW 2026–27</div>
-      <h1 id="title">Wildfire <em>Engineers</em></h1>
-      <p>We’re a robotics team from Hartsdale, NY. See how we planned routes, built attachments and used data to drive straighter.</p>
+      <h1 id="title">Wild Fire <em>Engineers</em></h1>
+      <p>We’re a robotics team from Hartsdale, NY. We study wildfires, so we tell our robot’s story as a tree: <b>roots</b> for the plan, a <b>trunk</b> for the robot and its shared code, <b>branches</b> for attachments and <b>rings</b> for 880 test runs.</p>
       <div class="actions">
         <button class="primary" data-start><svg><use href="#play"/></svg>Start presentation</button>
-        <a class="outline" href="#data"><svg><use href="#bars"/></svg>Explore data</a>
+        <a class="outline" href="#data"><svg><use href="#bars"/></svg>See the 880 runs</a>
       </div>
     </div>
-    <div class="machine">
-      <svg viewBox="0 0 700 560" role="img" aria-label="Our yellow LEGO robot with its white SPIKE Prime hub and attachment gears marked">
-        <defs>
-          <clipPath id="silhouette">
-            <path d="M13 489L166 175 191 174 204 211 214 194 227 193 224 174 229 171 248 170 246 151 250 148 257 149 262 169 297 168 295 150 300 147 307 148 311 167 346 166 345 149 351 146 357 147 360 165 396 165 395 146 400 144 407 146 410 164 446 163 446 144 453 142 458 144 460 162 585 161 590 164 588 185 659 184 663 188 668 218 676 163 700 163 760 490 760 510 700 712 671 711 667 726 660 729 170 719 162 716 154 698 127 698 13 505Z"/>
-          </clipPath>
-          <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0V38" fill="none" stroke="#9db8cb" stroke-opacity=".19"/></pattern>
-          <radialGradient id="fade"><stop offset=".55" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
-          <mask id="edge"><ellipse cx="350" cy="280" rx="500" ry="370" fill="url(#fade)"/></mask>
-        </defs>
-        <path d="M-130-90h970v740h-970z" mask="url(#edge)" fill="url(#grid)"/>
-        <g fill="none" transform="translate(353 280)">
-          <circle r="246" stroke="#a6bccb" stroke-opacity=".26"/>
-          <circle r="236" stroke="#9aaeba" stroke-opacity=".5" stroke-dasharray="1 9.3" stroke-width="7"/>
-          <circle r="215" stroke="#ff692d" stroke-opacity=".48" stroke-dasharray="5 10"/>
-          <path d="M-249 0H249M0-250V250" stroke="#b9d3e6" stroke-opacity=".25" stroke-dasharray="4 7"/>
-          <circle r="246" stroke="#ff6126" stroke-width="3" stroke-dasharray="98 675" transform="rotate(-53)"/>
-        </g>
-        <g class="robot-shadow">
-          <g transform="translate(353 282) rotate(-10) scale(.64) translate(-386 -435)">
-            <image href="img/drive-base.webp" width="900" height="1200" clip-path="url(#silhouette)"/>
-          </g>
-        </g>
-        <g class="annotations">
-          <path d="M424 236 531 85H677M223 302 97 440H12" fill="none" stroke="#ff783f" stroke-width="1.6"/>
-          <g fill="#ff6427" stroke="#fff" stroke-width="2.5"><circle cx="424" cy="236" r="6"/><circle cx="223" cy="302" r="6"/></g>
-          <g fill="none" stroke="#ff783f"><circle cx="424" cy="236" r="12"/><circle cx="223" cy="302" r="12"/></g>
-          <text x="677" y="73" text-anchor="end">SPIKE PRIME HUB</text>
-          <text x="12" y="464">ATTACHMENT GEARS</text>
-        </g>
-        <path d="M34 76h11m-5.5-5.5v11M633 456h11m-5.5-5.5v11M72 266h11m-5.5-5.5v11M605 228h11m-5.5-5.5v11" stroke="#9ea9b3" stroke-width="1.4"/>
-      </svg>
+    <div class="machine tree">
+      <svg viewBox="0 0 1500 1410" role="img" aria-label="A realistic tree with our base robot in the hollow of its trunk. Roots are our plan, the trunk is our base robot, branches are our attachments."><image href="img/hero-tree.webp" width="1500" height="1410"/><g class="scar" text-anchor="middle"><text x="750" y="980" class="big">880</text><text x="750" y="1030">runs logged</text></g></svg>
     </div>
   </div>
 </section>
@@ -86,34 +59,33 @@
   <div class="wrap">
     <div><svg viewBox="0 0 36 36"><rect x="5" y="11" width="26" height="19" rx="4"/><path d="M18 11V5h-4M2 17v7m32-7v7M12 18v3m12-3v3m-10 5h8"/></svg><b>2</b>Robots built</div>
     <div><svg viewBox="0 0 36 36"><path d="m3 9 10-4 10 4 10-4v22l-10 4-10-4-10 4ZM13 5v22M23 9v22"/></svg><b>3</b>Test fields</div>
-    <div><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="13"/><circle cx="18" cy="18" r="7"/><path d="M18 1v7m0 20v7M1 18h7m20 0h7M17 18h2"/></svg><b>8</b>Missions tackled</div>
-    <div><svg viewBox="0 0 36 36"><path d="M4 30h28M7 24v-7m7 7V9m8 15V14m7 10V4" stroke-width="3"/></svg><b>792</b>Runs logged</div>
+    <div><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="13"/><circle cx="18" cy="18" r="7"/><path d="M18 1v7m0 20v7M1 18h7m20 0h7M17 18h2"/></svg><b>11</b>Missions worked on</div>
+    <div><svg viewBox="0 0 36 36"><path d="M4 30h28M7 24v-7m7 7V9m8 15V14m7 10V4" stroke-width="3"/></svg><b>880</b>Runs logged</div>
   </div>
 </div>
 
 <div id="story">
   <div class="wrap story-heading">
-    <div><div class="eyebrow"><i></i> Robot design</div><h2>Our robot story</h2></div>
-    <a href="#plan">Follow the 7 chapters <svg><use href="#right"/></svg></a>
+    <div><div class="eyebrow"><i></i> Robot design</div><h2>How our robot grew</h2></div>
+    <a href="#plan">Follow the 8 chapters <svg><use href="#right"/></svg></a>
   </div>
   <nav class="chapters" aria-label="Robot design chapters">
     <div class="wrap">
-      <a href="#plan">01 Strategy</a><a href="#aligner">02 Alignment</a><a href="#attachments">03 Attachments</a>
-      <a href="#driving">04 Driving</a><a href="#homing">05 Homing</a><a href="#data">06 Data</a><a href="#team">07 Team</a>
+      <a href="#plan">01 Roots</a><a href="#aligner">02 Trunk</a><a href="#branches">03 Branches</a><a href="#driving">04 Code</a><a href="#walk">05 Code walk</a><a href="#logger">06 Rings</a><a href="#turnfix">07 Fire scar</a><a href="#growth">08 New growth</a>
     </div>
   </nav>
-  <article id="plan" data-part="01" data-title="Field strategy">
+  <article id="plan" data-part="01" data-title="Roots: our plan">
     <div class="wrap">
       <div class="copy">
-        <div class="eyebrow">01 / Field strategy</div>
+        <div class="eyebrow">01 / Roots · Our plan</div>
         <h2>Which missions can share a trip?</h2>
-        <p>In September we split the field into red and blue. We started near each launch area, then looked for nearby missions we could solve together.</p>
-        <p>With two attachment motors, we could carry a push arm and a pull arm on one trip. Two robots let both groups test at once.</p>
-        <p class="take">Run D pairs missions 4 and 5 in one trip from red.</p>
+        <p>A tree starts with its roots. Ours is the plan. We sorted missions by how hard they looked, where they were, and whether we had to push, pull or lift.</p>
+        <p>We split the field into red and blue, then looked for nearby missions we could solve together. With two attachment motors, one trip can carry a push arm and a pull arm.</p>
+        <p class="take">Run 3 pairs missions 4 and 5 in one trip from red.</p>
       </div>
       <figure class="diagram">
 <svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" font-family="system-ui,Segoe UI,Arial,sans-serif">
-  <title>The BIOGLOW field: red side from the left launch area, blue side from the right launch area, with the missions the Wildfire Engineers worked on highlighted</title>
+  <title>The BIOGLOW field: red side from the left launch area, blue side from the right launch area, with the missions the Wild Fire Engineers worked on highlighted</title>
   <!-- Mission positions traced from the official BIOGLOW Robot Game Rulebook mission map (page 8);
        left launch area = red, right launch area = blue (rulebook page 6). -->
   <defs>
@@ -172,9 +144,9 @@
   <!-- other missions -->
   <g font-size="10" font-weight="800" text-anchor="middle" fill="#8a7d74">
     <g fill="#fff" stroke="#8a7d74" stroke-width="1.5">
-      <circle cx="236" cy="80" r="10"/><circle cx="323" cy="150" r="10"/><circle cx="440" cy="70" r="10"/><circle cx="476" cy="70" r="10"/><circle cx="409" cy="197" r="10"/>
+      <circle cx="236" cy="80" r="10"/><circle cx="323" cy="150" r="10"/><circle cx="409" cy="197" r="10"/>
     </g>
-    <text x="236" y="83.5">10</text><text x="323" y="153.5">10</text><text x="440" y="73.5">06</text><text x="476" y="73.5">07</text><text x="409" y="200.5">11</text>
+    <text x="236" y="83.5">10</text><text x="323" y="153.5">10</text><text x="409" y="200.5">11</text>
   </g>
   <!-- our missions -->
   <g font-size="11" font-weight="900" text-anchor="middle" fill="#fff">
@@ -182,16 +154,16 @@
       <circle cx="263.5" cy="340" r="12"/><circle cx="195.7" cy="212" r="12"/><circle cx="45" cy="176.5" r="12"/>
       <circle cx="59.3" cy="90" r="12"/><circle cx="129.5" cy="70" r="12"/>
       <circle cx="168.3" cy="70" r="12"/><circle cx="201.9" cy="70" r="12"/>
-      <circle cx="556" cy="152.6" r="12" fill="#2563c9"/>
+      <g fill="#2563c9"><circle cx="556" cy="152.6" r="12"/><circle cx="436" cy="70" r="12"/><circle cx="476" cy="70" r="12"/></g>
     </g>
     <text x="263.5" y="344">01</text><text x="195.7" y="216">02</text><text x="45" y="180.5">03</text>
     <text x="59.3" y="94">04</text><text x="129.5" y="74">05</text><text x="168.3" y="74">08</text><text x="201.9" y="74">09</text>
-    <text x="556" y="156.6">12</text>
+    <text x="556" y="156.6">12</text><text x="436" y="74">06</text><text x="476" y="74">07</text>
   </g>
   <!-- Run D label -->
   <g>
     <rect x="80" y="134" width="102" height="34" rx="7" fill="#fff" stroke="#c0392b" stroke-width="1.5"/>
-    <text x="131" y="148" text-anchor="middle" font-size="10.5" font-weight="800" fill="#c0392b">Run D · 4 + 5</text>
+    <text x="131" y="148" text-anchor="middle" font-size="10.5" font-weight="800" fill="#c0392b">Missions 4 + 5</text>
     <text x="131" y="161" text-anchor="middle" font-size="10" fill="#344455">one trip, two missions</text>
   </g>
 
@@ -203,17 +175,17 @@
   </g>
   <text x="20" y="410" font-size="10" fill="#526272">Mission spots traced from the official BIOGLOW Robot Game Rulebook map. River and lines simplified.</text>
 </svg>
-<figcaption><span>Route sketch · Run D</span><button class="pause">Pause</button><button class="replay">Replay</button></figcaption>
+<figcaption><span>Route sketch · Run 3</span><button class="pause">Pause</button><button class="replay">Replay</button></figcaption>
 </figure>
     </div>
   </article>
-  <article id="aligner" data-part="02" data-title="Alignment">
+  <article id="aligner" data-part="02" data-title="Trunk: three fields">
     <div class="wrap">
       <div class="copy">
-        <div class="eyebrow">02 / Alignment</div>
+        <div class="eyebrow">02 / Trunk · Base robot</div>
         <h2>Three fields, one checkpoint</h2>
-        <p>The Tidal Engineers told us their practice scores didn’t carry over to competition. So we tested at our center, at home and at another center.</p>
-        <p>Our robot sometimes arrived a little off-center. The sloped sides of our front guide slide it into place against the model.</p>
+        <p>The trunk is our base robot. The Tidal Engineers told us their practice scores didn’t carry over to competition. So we tested at our center, at home and at another center.</p>
+        <p>Sometimes our robot arrived a little off-center. The sloped sides of our front guide slide it into place against the model.</p>
         <p class="take">Now the next move starts from a spot we know.</p>
       </div>
       <figure class="diagram">
@@ -266,14 +238,26 @@
 </figure>
     </div>
   </article>
-  <article id="attachments" data-part="03" data-title="Lifting the platform">
+  <article id="branches" data-part="03" data-title="Branches: attachments">
     <div class="wrap">
       <div class="copy">
-        <div class="eyebrow">03 / Attachments · Missions 8 + 9</div>
-        <h2>How do we lift the platform?</h2>
+        <div class="eyebrow">03 / Branches · Attachments</div>
+        <h2>Five branches, no pins</h2>
+        <p>Each attachment is a branch. Growers <b>graft</b> a new branch onto a tree. Our attachments join without pins: their gears meet the two gears on the robot.</p>
+        <p>Lining up those gears took several versions.</p>
+        <p class="take">Same trunk, different branch for each job.</p>
+      </div>
+      <ul class="branchcards"><li><img src="img/leaf-big.webp" loading="lazy" alt="Leaf catcher with a wide blue frame"><div><b>Leaf catcher</b><span>Missions 4 + 5</span>More axles and a wide lower frame help catch the leaves.</div></li><li><img src="img/lever-big.webp" loading="lazy" alt="Hinged platform lever built from blue frames"><div><b>Platform lever</b><span>Missions 8 + 9</span>A hinge replaced the motor arm that stalled.</div></li><li><img src="img/seed-big.webp" loading="lazy" alt="Seeds and rock attachment on a yellow plate"><div><b>Seeds + rock</b><span>Missions 1, 2 + 3</span>We tuned speed and acceleration to stay off the wall.</div></li><li><img src="img/crate-big.webp" loading="lazy" alt="Seed crate on a long arm"><div><b>Seed crate</b><span>Mission 12</span>A crate catches falling seeds. A second arm reaches for the red circle.</div></li><li><img src="img/fork-big.webp" loading="lazy" alt="Two-prong fork and flat paddle"><div><b>Fork + paddle</b><span>Missions 6, 7, 12 + 13</span>Each motor turns its own arm on the blue side.</div></li></ul>
+    </div>
+  </article>
+  <article id="attachments" data-part="03" data-title="Pruned: the motor arm">
+    <div class="wrap">
+      <div class="copy">
+        <div class="eyebrow">03 / Branches · Missions 8 + 9</div>
+        <h2>The branch we pruned</h2>
         <p><b>Michael’s motor arm</b> swung in an arc. Even with new gears for more turning force, both motors stalled.</p>
         <p><b>Evan’s hinged lever</b> slides under the platform. As the robot drives forward, the lever tips up and lifts it.</p>
-        <p class="take">We kept the lever. The drive motors supply the force.</p>
+        <p class="take">We pruned the arm and kept the lever.</p>
       </div>
       <figure class="diagram">
 <svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" font-family="system-ui,Segoe UI,Arial,sans-serif">
@@ -348,10 +332,10 @@
   <article id="driving" data-part="04" data-title="Drift">
     <div class="wrap">
       <div class="copy">
-        <div class="eyebrow">04 / Driving</div>
+        <div class="eyebrow">04 / Code · Driving straight</div>
         <h2>Different missions, same drift</h2>
         <p><b>Charles and Max</b> saw the robot turn toward the wall when it sped up too fast. On Flip the Rock, a small turn meant missing a tiny hole.</p>
-        <p><b>On missions 4 and 5</b> extra axles helped catch the leaves, but the robot still drifted. Even our new platform lever needed a straight approach.</p>
+        <p><b>On missions 4 and 5</b> extra axles helped catch the leaves, but the robot still drifted. Even our new lever needed a straight approach.</p>
         <p class="take">How could we correct our heading as we drove?</p>
       </div>
       <figure class="diagram">
@@ -395,12 +379,12 @@
 </figure>
     </div>
   </article>
-  <article id="sensors" data-part="04" data-title="Code and sensors">
+  <article id="sensors" data-part="04" data-title="Gyro and encoders">
     <div class="wrap">
       <div class="copy">
-        <div class="eyebrow">04 / Driving · Milly</div>
+        <div class="eyebrow">04 / Code · Sensors</div>
         <h2>What the robot senses</h2>
-        <p>The <b>gyro</b> in the hub measures which way we’re facing. We enabled gyro control so Pybricks can steer back toward the target heading.</p>
+        <p>The <b>gyro</b> in the hub measures which way we’re facing. With gyro control on, Pybricks steers back toward the heading we asked for.</p>
         <pre aria-label="Lines from team_setup.py"><code>USE_GYRO = <em>True</em>
 robot.<strong>use_gyro</strong>(USE_GYRO)</code></pre>
         <p>Motor <b>encoders</b> count wheel rotation to estimate distance. We measured the actual travel on the mat to check it.</p>
@@ -408,13 +392,41 @@ robot.<strong>use_gyro</strong>(USE_GYRO)</code></pre>
       <figure class="photo"><img src="img/robot-base-top.jpg" loading="lazy" alt="Overhead view of the white SPIKE Prime hub and both black drive wheels"><figcaption>SPIKE Prime hub above the two drive wheels</figcaption></figure>
     </div>
   </article>
+  <article id="codebase" data-part="04" data-title="One trunk, seven programs">
+    <div class="wrap">
+      <div class="copy">
+        <div class="eyebrow">04 / Code · Shared setup</div>
+        <h2>Our code is a tree too</h2>
+        <p>We have seven run programs. They all branch from one shared file, <b>team_setup.py</b>. Change the wheel spacing there and every run gets it.</p>
+        <pre aria-label="Line from Run_D.py, shortened"><code>hub, robot, RAM, LAM, _log = \
+  <strong>make_robot</strong>("Run 3 - Missions 4+5",
+    straight_speed=<em>800</em>, …)</code></pre>
+        <p>Before it moves, the setup checks the battery and waits up to 3 seconds for the gyro.</p>
+        <p class="take">If the gyro isn’t ready, the run doesn’t start.</p>
+      </div>
+      <figure class="codetree"><svg viewBox="0 0 600 600" role="img" aria-label="Seven run programs branch from one shared setup file, which stands on Pybricks"><path fill="#7a4526" d="M262 505C274 420 282 250 291 70H309C318 250 326 420 338 505Z"/><g fill="none" stroke="#7a4526" stroke-linecap="round"><path d="M300 372C206 366 171 334 92 300" stroke-width="15"/><path d="M300 300C206 294 171 239 92 205" stroke-width="15"/><path d="M300 225C219 219 188 144 120 110" stroke-width="15"/><path d="M300 225C381 219 412 144 480 110" stroke-width="15"/><path d="M300 300C394 294 429 239 508 205" stroke-width="15"/><path d="M300 372C394 366 429 334 508 300" stroke-width="15"/><path d="M300 497C240 530 180 530 120 556M300 497C360 530 420 530 480 556" stroke-width="20"/></g><g><rect x="6" y="273" width="172" height="54" rx="9" fill="#F7E6C8"/><text x="92" y="295" text-anchor="middle" font-weight="700" font-size="17" fill="#A62B0D">Run 1</text><text x="92" y="316" text-anchor="middle" font-size="14" fill="#3a1a0e">Mission 3</text></g><g><rect x="6" y="178" width="172" height="54" rx="9" fill="#F7E6C8"/><text x="92" y="200" text-anchor="middle" font-weight="700" font-size="17" fill="#A62B0D">Run 2</text><text x="92" y="221" text-anchor="middle" font-size="14" fill="#3a1a0e">Mission 2</text></g><g><rect x="34" y="83" width="172" height="54" rx="9" fill="#F7E6C8"/><text x="120" y="105" text-anchor="middle" font-weight="700" font-size="17" fill="#A62B0D">Run 3</text><text x="120" y="126" text-anchor="middle" font-size="14" fill="#3a1a0e">Missions 4 + 5</text></g><g><rect x="214" y="35" width="172" height="54" rx="9" fill="#F7E6C8"/><text x="300" y="57" text-anchor="middle" font-weight="700" font-size="17" fill="#A62B0D">Run 4</text><text x="300" y="78" text-anchor="middle" font-size="14" fill="#3a1a0e">Missions 8 + 9</text></g><g><rect x="394" y="83" width="172" height="54" rx="9" fill="#F7E6C8"/><text x="480" y="105" text-anchor="middle" font-weight="700" font-size="17" fill="#A62B0D">Run 5</text><text x="480" y="126" text-anchor="middle" font-size="14" fill="#3a1a0e">Mission 1 + cross</text></g><g><rect x="422" y="178" width="172" height="54" rx="9" fill="#F7E6C8"/><text x="508" y="200" text-anchor="middle" font-weight="700" font-size="17" fill="#A62B0D">Run 6</text><text x="508" y="221" text-anchor="middle" font-size="14" fill="#3a1a0e">Missions 6, 7, 12, 13</text></g><g><rect x="422" y="273" width="172" height="54" rx="9" fill="#F7E6C8"/><text x="508" y="295" text-anchor="middle" font-weight="700" font-size="17" fill="#A62B0D">Run 7</text><text x="508" y="316" text-anchor="middle" font-size="14" fill="#3a1a0e">Mission 12</text></g><rect x="172" y="392" width="256" height="92" rx="9" fill="#1a0c08" stroke="#FFB765" stroke-width="2"/><text x="300" y="424" text-anchor="middle" font-family="Consolas,monospace" font-weight="700" font-size="22" fill="#FFB765">team_setup.py</text><text x="300" y="450" text-anchor="middle" font-size="15" fill="#FBEBD6">ports, wheel size, gyro,</text><text x="300" y="470" text-anchor="middle" font-size="15" fill="#FBEBD6">battery check, speed cap</text><text x="300" y="586" text-anchor="middle" font-size="17" font-weight="700" fill="#FFB765">Roots: Pybricks</text></svg><figcaption>Our code tree. Run numbers follow our table order.</figcaption></figure>
+    </div>
+  </article>
+  <article id="walk" data-part="05" data-title="Code walk">
+    <div class="wrap">
+      <div class="copy">
+        <div class="eyebrow">05 / Code walk · Missions 4 + 5</div>
+        <h2>Read a run line by line</h2>
+        <p>This is the start of our program for missions 4 and 5. <b>RAM</b> is the right arm motor. Drives are in millimeters and turns are in degrees.</p>
+        <p>For a timed arm move, the first number is speed and the second is milliseconds.</p>
+        <p class="take">Two missions, one trip, one list of moves.</p>
+      </div>
+      <figure class="panel codewalk"><figcaption>Run_D.py <span>Tap a line</span></figcaption><ol><li><button data-explain="Reset the right arm. It backs up at 500 degrees per second for 1 second, so it starts from the same spot each run." aria-pressed=true><code>RAM.run_time(-500, 1000)</code></button></li><li><button data-explain="Drive 792 mm. The motor encoders measure the distance while the gyro holds the heading." aria-pressed=false><code>robot.straight(792)</code></button></li><li><button data-explain="Turn 9° to the left. A minus sign means left." aria-pressed=false><code>robot.turn(-9)</code></button></li><li><button data-explain="Creep forward 32 mm to get in range." aria-pressed=false><code>robot.straight(32)</code></button></li><li><button data-explain="Lower the arm. This is a timed move: 0.635 seconds." aria-pressed=false><code>RAM.run_time(800, 635)</code></button></li><li><button data-explain="Turn 18° to the right. The arm lands inside the hole." aria-pressed=false><code>robot.turn(18)</code></button></li><li><button data-explain="Lift. The arm runs the other way at high speed for 2.2 seconds." aria-pressed=false><code>RAM.run_time(-2500, 2200)</code></button></li><li><button data-explain="Back away from the first mission." aria-pressed=false><code>robot.straight(-53)</code></button></li><li><button data-explain="Turn toward the leaves for the second mission." aria-pressed=false><code>robot.turn(-53)</code></button></li><li><button data-explain="Push up against the mission model, then let the motors relax. The robot lines itself up on the model." aria-pressed=false><code>robot.straight(155, then=Stop.COAST)</code></button></li></ol><p class="explain" aria-live="polite">Reset the right arm. It backs up at 500 degrees per second for 1 second, so it starts from the same spot each run.</p></figure>
+    </div>
+  </article>
   <article id="homing" data-part="05" data-title="Arm homing">
     <div class="wrap">
       <div class="copy">
-        <div class="eyebrow">05 / Arm homing</div>
+        <div class="eyebrow">05 / Code walk · Homing</div>
         <h2>Same time, different finish</h2>
         <p>Our code runs an arm motor for a set time. When the arm starts higher, it finishes higher, even if the motor runs for exactly the same time.</p>
-        <p>We bring each arm back to a known starting point before a run. That reset is called <b>homing</b>.</p>
+        <p>So we bring the arm back to a known starting point first. That reset is called <b>homing</b>.</p>
+        <pre aria-label="Homing line from Run_D.py"><code>RAM.<strong>run_time</strong>(<em>-500</em>, <em>1000</em>)</code></pre>
         <p class="take">Next we want to set an end angle for each move.</p>
       </div>
       <figure class="diagram">
@@ -464,48 +476,48 @@ robot.<strong>use_gyro</strong>(USE_GYRO)</code></pre>
 </figure>
     </div>
   </article>
-  <article id="data" data-part="06" data-title="Heading error">
+  <article id="logger" data-part="06" data-title="Run logger">
     <div class="wrap">
       <div class="copy">
-        <div class="eyebrow">06 / Test data · Run D</div>
-        <h2>How straight was straight?</h2>
-        <p>On November 14, we tested the start of Run D. We asked for <b>600 mm</b> of travel and <b>0°</b> of change in heading. The encoders put both drives within a millimeter of the distance target.</p>
-        <p>The gyro told a different story. Run 53 ended 4.89° to the right. Run 72 ended just 0.07° to the left.</p>
-        <p class="take">Accuracy tells us how close one result is to the target.</p>
+        <div class="eyebrow">06 / Rings · Run logger</div>
+        <h2>Our robot keeps a diary</h2>
+        <p>After every drive, turn and arm move, our logger saves what we <b>asked for</b> and what the robot <b>did</b>: distance, direction, time and arm angle.</p>
+        <p>A dashboard puts those numbers into a layout we can read.</p>
+        <p class="credit">Run logging by Milly and Max, with help from our mentor and coaches.</p>
+        <p class="take">We can see what happened inside a run, not only where it ended.</p>
       </div>
-      <figure class="panel example">
-        <figcaption>Heading error <span>Target 0°</span></figcaption>
-        <div class="traces">
-          <div><small>Run 53</small><b>+4.89°</b><span>599.14 mm</span></div>
-          <div><small>Run 72</small><b>−0.07°</b><span>599.63 mm</span></div>
-        </div>
-        <svg viewBox="0 0 550 164" role="img" aria-label="Run 53 points nearly five degrees to the right of target. Run 72 points almost exactly ahead.">
-          <path d="M16 136H534M115 136v-74m320 74v-74" stroke="#cad1d6" stroke-width="2"/>
-          <path d="M275 21v122" stroke="#182530" stroke-width="2" stroke-dasharray="4 4"/>
-          <path d="M115 122H435" stroke="#687786"/>
-          <g fill="#bb3d24"><circle cx="431.48" cy="122" r="7"/><path d="M431 113V48H392" stroke="currentColor" fill="none"/></g>
-          <g fill="#007658"><circle cx="272.76" cy="122" r="7"/><path d="M273 113V48H170" stroke="currentColor" fill="none"/></g>
-          <g font-size="15" font-weight="700"><text x="160" y="53" text-anchor="end" fill="#007658">Run 72</text><text x="385" y="53" text-anchor="end" fill="#bb3d24">Run 53</text></g>
-          <g font-size="14" fill="#52606b" text-anchor="middle"><text x="115" y="157">5° left</text><text x="275" y="157">0°</text><text x="435" y="157">5° right</text></g>
-        </svg>
-      </figure>
+      <figure class="panel logfig"><figcaption>One move in our log <span>Run 53 · Nov 14</span></figcaption>
+<pre><code>robot.<strong>straight</strong>(600)</code></pre>
+<dl><div><dt>We asked for</dt><dd>600 mm</dd></div><div><dt>Wheels measured</dt><dd>599.14 mm</dd></div><div><dt>Turned during the drive</dt><dd>0.38°</dd></div><div class="bad"><dt>Heading error at the end</dt><dd>4.89°</dd></div></dl>
+<p class="explain">It turned only 0.38° while driving, so it was already about 4.5° off <b>before</b> it moved. The drive itself went straight.</p></figure>
+    </div>
+  </article>
+  <article id="data" data-part="06" data-title="Tree rings: 880 runs">
+    <div class="wrap">
+      <div class="copy">
+        <div class="eyebrow">06 / Rings · Test data</div>
+        <h2>880 runs, one ring per Saturday</h2>
+        <p>Most trees here add a ring each year. We added one each Saturday. Each dot is a run, colored by how straight its first drive was.</p>
+        <p>Of the 774 runs we could measure, <b>91%</b> finished their first drive within 1° of straight.</p>
+        <ul class="key"><li><span></span><b>705 healthy</b> Up to 1° off</li><li><span></span><b>35 scorched</b> Above 1° up to 2.5°</li><li><span></span><b>34 fire scars</b> Over 2.5° off</li><li class="none"><span></span><b>106 no reading</b> No drive of 100+ mm</li></ul>
+      </div>
+      <figure class="panel rings"><figcaption>880 runs, seven rings <span id="ring-count"></span></figcaption>
+<div class="filters" role="group" aria-label="Highlight runs"><button data-g="all" aria-pressed="true">All runs</button><button data-g="1" aria-pressed="false">Missions 4 + 5</button><button data-g="2" aria-pressed="false">Missions 8 + 9</button><button data-g="3" aria-pressed="false">Mission 3</button></div>
+<svg id="ring-chart" viewBox="-440 -440 880 880" role="img" aria-label="Tree cross-section with 880 dots, one per logged run, in seven rings from October 31 to December 19"></svg>
+<label for="ring-pick"><output for="ring-pick" id="ring-out"></output></label><input type="range" id="ring-pick" min="1" max="880" value="1" aria-label="Inspect one run"></figure>
     </div>
   </article>
   <article id="precision" data-part="06" data-title="Repeatability">
     <div class="wrap">
       <div class="copy">
-        <div class="eyebrow">06 / Test data · Repeatability</div>
+        <div class="eyebrow">06 / Rings · Repeatability</div>
         <h2>65 of 75 within 1°</h2>
-        <p><b>Precision</b> tells us how tightly the results group together. We checked every 600 mm opening drive on November 14. Half were off by 0.36° or less.</p>
-        <p>Each dot shows one drive. We check yellow and red readings to see what went wrong.</p>
-        <ul class="key">
-          <li><span></span><b>65 green</b> Up to 1° off</li>
-          <li><span></span><b>7 yellow</b> Above 1° up to 2.5°</li>
-          <li><span></span><b>3 red</b> Over 2.5° off</li>
-        </ul>
+        <p><b>Accuracy</b> is how close one try gets to the target. <b>Precision</b> is how tightly the tries group together. We checked the same 600 mm drive 75 times on November 14.</p>
+        <p>Half were off by 0.36° or less. Slide to run 53 to see the one that started out turned.</p>
+        <ul class="key"><li><span></span><b>65 green</b> Up to 1° off</li><li><span></span><b>7 yellow</b> Above 1° up to 2.5°</li><li><span></span><b>3 red</b> Over 2.5° off</li></ul>
       </div>
       <figure class="panel chart">
-        <figcaption>Heading error <span>Run D · 600 mm</span></figcaption>
+        <figcaption>Heading error <span>Missions 4 + 5 · 600 mm</span></figcaption>
         <svg viewBox="0 0 560 270" role="img" aria-label="75 trials in order. Errors ranged from 2.88 degrees left to 4.89 degrees right.">
           <rect x="48" y="123" width="490" height="50" fill="#dcf6eb"/>
           <path d="M48 23H538M48 73H538M48 123H538M48 173H538M48 223H538" stroke="#cdd4d9" stroke-dasharray="4 4"/>
@@ -519,36 +531,45 @@ robot.<strong>use_gyro</strong>(USE_GYRO)</code></pre>
       </figure>
     </div>
   </article>
-  <article id="testing" data-part="06" data-title="Competition choice">
+  <article id="turnfix" data-part="07" data-title="Fire scar: the slow turn">
     <div class="wrap">
       <div class="copy">
-        <div class="eyebrow">06 / Test data · Six Saturdays</div>
-        <h2>792 runs logged</h2>
-        <p>Two robots helped us test more ideas in practice. For competition, we had to choose one.</p>
-        <p>We compared the same move on both robots and looked at how close each came to the target across repeated tries.</p>
-        <p class="take">We wanted a robot that could repeat a good run.</p>
+        <div class="eyebrow">07 / Fire scar · A bug we fixed</div>
+        <h2>From 6.6 seconds to 0.6</h2>
+        <p>A fire scar shows where a tree was hurt and kept growing. Ours was a slow turn on missions 8 and 9.</p>
+        <p>In one turn the wheels counted 53° but the gyro saw only 43°. Our code had the wheels too close together, so turns came up short and the robot crawled the rest of the way.</p>
+        <p>We changed the wheel spacing and how exactly a turn has to finish.</p>
+        <p class="take">The data told us which numbers to change.</p>
       </div>
-      <figure class="panel volume">
-        <figcaption>Runs per practice <span>2026</span></figcaption>
-        <ol>
-          <li>Oct 31 <i style="--count:156"></i>156</li>
-          <li>Nov 07 <i style="--count:130"></i>130</li>
-          <li>Nov 14 <i style="--count:75"></i>75</li>
-          <li>Nov 21 <i style="--count:105"></i>105</li>
-          <li>Dec 05 <i style="--count:132"></i>132</li>
-          <li>Dec 12 <i style="--count:194"></i>194</li>
-        </ol>
-        <small>Includes tests and partial runs through December 12.</small>
-      </figure>
+      <figure class="panel fix"><figcaption>One 45° turn, missions 8 + 9 <span>Typical time</span></figcaption>
+<div class="bars"><div><span>Before</span><i style="--w:100%" class="slow"></i><b>6.6 s</b></div><div><span>After</span><i style="--w:9.7%"></i><b>0.6 s</b></div></div>
+<pre><code>AXLE_MM = <del>101.6</del> <em>124</em>
+HEADING_TOLERANCE_DEG = <del>2</del> <em>None</em></code></pre>
+<small>Median of 16 turns before the change on December 12 and 127 after, through December 19. “None” uses the Pybricks setting.</small></figure>
     </div>
   </article>
-  <article id="team" data-part="07" data-title="Our team">
+  <article id="growth" data-part="08" data-title="New growth">
     <div class="wrap">
       <div class="copy">
-        <div class="eyebrow">07 / Our team</div>
+        <div class="eyebrow">08 / New growth · What’s next</div>
+        <h2>The scar we’re studying now</h2>
+        <p>More than half of our fire scars come from one run: <b>Mission 3</b>. It also speeds up faster than our other runs.</p>
+        <p>We’ll change one thing at a time: three runs before, three runs after, then compare.</p>
+        <p class="take">After that, arms that move to an angle, not for a set time.</p>
+      </div>
+      <figure class="panel nextfig"><figcaption>Mission 3 <span>Red is more than 2.5° off</span></figcaption>
+<div class="share"><i style="--w:19"></i><i style="--w:15" class="rest"></i></div><p class="sharelab"><span><b>19</b> from Mission 3</span><span><b>15</b> from all other runs</span></p>
+<dl><div><dt>Speed-up setting, Mission 3</dt><dd>600</dd></div><div><dt>Speed-up setting, other runs</dt><dd>400</dd></div></dl>
+<p class="explain">On all 13 big misses on December 19, the wheels were steering right while the robot still turned left. That’s a clue it slips or gets pushed.</p></figure>
+    </div>
+  </article>
+  <article id="team" data-part="08" data-title="Our team">
+    <div class="wrap">
+      <div class="copy">
+        <div class="eyebrow">08 / New growth · Our team</div>
         <h2>What we’re proud of</h2>
         <blockquote>“Back in September, some of us didn’t think we were good at building or coding. Now we can watch a run miss, tell each other what we saw, and figure out what to try next.”</blockquote>
-        <p>We’re the <b>Wildfire Engineers</b> from the Westchester Development Center in Hartsdale, NY. Thanks for letting us show you what we built.</p>
+        <p>We’re the <b>Wild Fire Engineers</b> from the Westchester Development Center in Hartsdale, NY. After a fire, a forest can grow back. After a miss, we prune and rebuild.</p>
       </div>
       <figure class="photo team-image"><img src="img/hero-team-robot.jpg" alt="Two teammates showing their LEGO builds" loading="lazy"></figure>
     </div>
@@ -563,6 +584,7 @@ robot.<strong>use_gyro</strong>(USE_GYRO)</code></pre>
       <tr><th scope="row">01–03 <span>Charles &amp; Max</span></th><td>We turned toward the wall or missed the hole on Flip the Rock.</td><td>We tuned speed and acceleration and used <a href="#sensors">gyro correction</a>.</td></tr>
       <tr><th scope="row">04–05 <span>Leaves</span></th><td>The attachment missed leaves and the robot drifted.</td><td>We added more axles to catch leaves and <a href="#data">measured drift</a>.</td></tr>
       <tr><th scope="row">08–09 <span>Michael &amp; Evan</span></th><td>Both motors stalled trying to lift the research platform.</td><td>We switched to a <a href="#attachments">hinged lever</a> powered by driving forward.</td></tr>
+      <tr><th scope="row">06, 07, 12 + 13 <span>Blue side</span></th><td>Several blue side missions needed different moves.</td><td>We built a <a href="#branches">fork and a paddle</a>, each on its own motor.</td></tr>
       <tr><th scope="row">12 <span>Seeds</span></th><td>Seeds fell and the red circle slipped out of the arm.</td><td>We built a crate to catch the seeds and a small arm for the circle.</td></tr>
     </tbody>
   </table>
@@ -571,6 +593,10 @@ robot.<strong>use_gyro</strong>(USE_GYRO)</code></pre>
   <div class="eyebrow"><i></i> Photos</div>
   <h2>Inside practice</h2>
   <div class="photos">
+    <button><img loading="lazy" src="img/act-leaf.webp" alt="Setting up the leaf catcher run"></button>
+    <button><img loading="lazy" src="img/act-lever.webp" alt="Fitting the platform lever together"></button>
+    <button><img loading="lazy" src="img/act-crate.webp" alt="Lining up the seed crate at launch"></button>
+    <button><img loading="lazy" src="img/act-fork.webp" alt="Setting the fork and paddle run"></button>
     <button><img loading="lazy" src="img/run-setup-field.jpg" alt="Setting up a run on the BIOGLOW field"></button>
     <button><img loading="lazy" src="img/attachments-table.jpg" alt="Our two drive bases and interchangeable attachments"></button>
     <button><img loading="lazy" src="img/attachment-check.jpg" alt="Checking the travel of an attachment by hand"></button>
@@ -587,7 +613,7 @@ robot.<strong>use_gyro</strong>(USE_GYRO)</code></pre>
 </section>
 </main>
 <footer><div class="wrap">
-  <a class="brand" href="#top"><img src="assets/flame.svg" alt="" width="30" height="36">Wildfire Engineers</a>
+  <a class="brand" href="#top"><img src="assets/flame.svg" alt="" width="30" height="36">Wild Fire Engineers</a>
   <span>FIRST LEGO League Challenge · Hartsdale, NY</span>
   <a href="#top">Back to top ↑</a>
 </div></footer>
