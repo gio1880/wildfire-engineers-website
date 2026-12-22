@@ -105,3 +105,14 @@ document.querySelectorAll('.codewalk').forEach(panel => {
   filters.forEach(b => b.onclick = () => filter(b));
   filter(filters[0]);
 }
+
+// Real photos or 3D models on the attachment cards, and the build picker.
+document.querySelectorAll('.switch button').forEach(b => b.onclick = () => {
+  const view = b.closest('.branchview');
+  view.querySelectorAll('.switch button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  view.querySelectorAll('.branchcards img').forEach(i => i.hidden = i.classList.contains('render') !== (b.dataset.view === 'robot'));
+});
+document.querySelectorAll('.picks button').forEach(b => b.onclick = () => {
+  document.querySelectorAll('.picks button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  document.querySelectorAll('.build').forEach(d => d.hidden = d.id !== 'build-' + b.dataset.build);
+});

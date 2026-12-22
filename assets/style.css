@@ -379,7 +379,7 @@ dt{color:#5b3521}dd{margin:0;font-weight:700}dl .bad dd{color:#b3260c}
 #stage .copy h2{font-size:clamp(34px,min(3.7vw,7vh),70px)}
 #stage #ring-chart{max-height:calc(100dvh - 376px)}
 #stage .codetree svg{max-height:calc(100dvh - 210px)}
-#stage .branchcards img{height:clamp(90px,19vh,230px)}
+#stage .branchcards img{height:clamp(80px,16.5vh,230px)}
 #stage pre{font-size:clamp(14px,min(1.2vw,2.2vh),21px)}
 #stage .codewalk button{padding-block:clamp(2px,.7vh,8px)}
 @media(max-width:1200px){.branchcards li,.branchcards li:nth-child(n+4){grid-column:span 3}.branchcards li:last-child{grid-column:1/-1}}
@@ -393,3 +393,20 @@ dt{color:#5b3521}dd{margin:0;font-weight:700}dl .bad dd{color:#b3260c}
   .sharelab{font-size:15px}
 }
 @media(max-width:430px){.brand{font-size:18px;gap:7px}}
+
+/* real photos beside 3D models (2026-12-22) */
+[hidden]{display:none!important}
+.switch{margin:0 0 14px}
+.switch button,.picks button{color:#f0d9bd;border-color:#8a5a38}
+.branchcards .render{object-fit:contain;padding:8px;background:#fff6e4}
+.picks{margin-top:26px}
+.build>p{font-size:19px;line-height:1.5;margin:20px 0;color:#f0d9bd}.build>p b{color:#fff3dc}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.trio figure{margin:0;background:var(--card);border-radius:11px;overflow:hidden}
+.trio div{aspect-ratio:.86}
+.trio img{display:block;width:100%;height:100%;object-fit:cover}
+.trio .render div{background:#fff6e4}.trio .render img{object-fit:contain;padding:18px}
+.trio figcaption{padding:11px 16px;color:#5b3521;font-weight:700}
+#builds .credit{margin-top:18px;font-size:15px;color:var(--rust)}
+@media(max-width:760px){.trio{grid-template-columns:1fr 1fr;gap:10px}.trio figure:first-child{grid-column:1/-1}.trio figure:first-child div{aspect-ratio:.95}.trio .render img{padding:8px}.build>p{font-size:16px}}
+.trio img[src*="crate-big"]{object-position:0 50%}

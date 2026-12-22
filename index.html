@@ -9,10 +9,10 @@
 <meta property="og:title" content="Wild Fire Engineers · FIRST LEGO League">
 <meta property="og:description" content="Two robots, three fields and 880 recorded runs. See what our team learned.">
 <link rel="icon" href="assets/flame.svg">
-<link rel="stylesheet" href="assets/style.css?v=7">
+<link rel="stylesheet" href="assets/style.css?v=8">
 <script src="assets/story.js?v=3" defer></script>
 <script src="assets/runs.js?v=1" defer></script>
-<script src="assets/forest.js?v=3" defer></script>
+<script src="assets/forest.js?v=4" defer></script>
 </head>
 <body id="top">
 <svg xmlns="http://www.w3.org/2000/svg" hidden aria-hidden="true">
@@ -30,6 +30,7 @@
       <a href="#story">Robot story</a>
       <a href="#codebase">Our code</a>
       <a href="#data">Test data</a>
+      <a href="#builds">Builds</a>
       <a href="#missions">Missions</a>
       <a href="#team">Team</a>
       <a href="#gallery">Photos</a>
@@ -247,7 +248,7 @@
         <p>Lining up those gears took several versions.</p>
         <p class="take">Same trunk, different branch for each job.</p>
       </div>
-      <ul class="branchcards"><li><img src="img/leaf-big.webp" loading="lazy" alt="Leaf catcher with a wide blue frame"><div><b>Leaf catcher</b><span>Missions 4 + 5</span>More axles and a wide lower frame help catch the leaves.</div></li><li><img src="img/lever-big.webp" loading="lazy" alt="Hinged platform lever built from blue frames"><div><b>Platform lever</b><span>Missions 8 + 9</span>A hinge replaced the motor arm that stalled.</div></li><li><img src="img/seed-big.webp" loading="lazy" alt="Seeds and rock attachment on a yellow plate"><div><b>Seeds + rock</b><span>Missions 1, 2 + 3</span>We tuned speed and acceleration to stay off the wall.</div></li><li><img src="img/crate-big.webp" loading="lazy" alt="Seed crate on a long arm"><div><b>Seed crate</b><span>Mission 12</span>A crate catches falling seeds. A second arm reaches for the red circle.</div></li><li><img src="img/fork-big.webp" loading="lazy" alt="Two-prong fork and flat paddle"><div><b>Fork + paddle</b><span>Missions 6, 7, 12 + 13</span>Each motor turns its own arm on the blue side.</div></li></ul>
+      <div class="branchview"><div class="filters switch" role="group" aria-label="Pictures to show"><button type="button" data-view="photo" aria-pressed="true">Real photos</button><button type="button" data-view="robot" aria-pressed="false">3D on the robot</button></div><ul class="branchcards"><li><img src="img/leaf-big.webp" loading="lazy" alt="Leaf catcher with a wide blue frame"><img class="render" src="img/leaf-on-robot.webp" loading="lazy" alt="3D model of the leaf catcher on our robot" hidden><div><b>Leaf catcher</b><span>Missions 4 + 5</span>More axles and a wide lower frame help catch the leaves.</div></li><li><img src="img/lever-big.webp" loading="lazy" alt="Hinged platform lever built from blue frames"><img class="render" src="img/lever-on-robot.webp" loading="lazy" alt="3D model of the platform lever on our robot" hidden><div><b>Platform lever</b><span>Missions 8 + 9</span>A hinge replaced the motor arm that stalled.</div></li><li><img src="img/seed-big.webp" loading="lazy" alt="Seeds and rock attachment on a yellow plate"><img class="render" src="img/seed-on-robot.webp" loading="lazy" alt="3D model of the seeds + rock on our robot" hidden><div><b>Seeds + rock</b><span>Missions 1, 2 + 3</span>We tuned speed and acceleration to stay off the wall.</div></li><li><img src="img/crate-big.webp" loading="lazy" alt="Seed crate on a long arm"><img class="render" src="img/crate-on-robot.webp" loading="lazy" alt="3D model of the seed crate on our robot" hidden><div><b>Seed crate</b><span>Mission 12</span>A crate catches falling seeds. A second arm reaches for the red circle.</div></li><li><img src="img/fork-big.webp" loading="lazy" alt="Two-prong fork and flat paddle"><img class="render" src="img/fork-on-robot.webp" loading="lazy" alt="3D model of the fork + paddle on our robot" hidden><div><b>Fork + paddle</b><span>Missions 6, 7, 12 + 13</span>Each motor turns its own arm on the blue side.</div></li></ul></div>
     </div>
   </article>
   <article id="attachments" data-part="03" data-title="Pruned: the motor arm">
@@ -575,6 +576,18 @@ HEADING_TOLERANCE_DEG = <del>2</del> <em>None</em></code></pre>
     </div>
   </article>
 </div>
+<section id="builds" class="extra wrap">
+  <div class="eyebrow"><i></i> Real build + 3D model</div>
+  <h2>See how each build fits</h2>
+  <div class="filters picks" role="group" aria-label="Choose a build"><button type="button" data-build="base" aria-pressed="true">Base robot</button><button type="button" data-build="leaf" aria-pressed="false">Leaf catcher</button><button type="button" data-build="lever" aria-pressed="false">Platform lever</button><button type="button" data-build="seed" aria-pressed="false">Seeds + rock</button><button type="button" data-build="crate" aria-pressed="false">Seed crate</button><button type="button" data-build="fork" aria-pressed="false">Fork + paddle</button></div>
+  <div class="build" id="build-base"><p><b>Base robot</b> · The trunk. The hub, drive wheels and two attachment gears stay on for every run.</p><div class="trio"><figure class=""><div><img src="img/robot-base-top.jpg" loading="lazy" alt="Real photo of our base robot from above"></div><figcaption>Real photo</figcaption></figure><figure class="render"><div><img src="img/robot-3d.webp" loading="lazy" alt="3D model of our base robot"></div><figcaption>3D model</figcaption></figure><figure class="render"><div><img src="img/robot-3d-open.webp" loading="lazy" alt="3D model with the side walls off, showing the motors and wheels"></div><figcaption>Side walls off</figcaption></figure></div></div>
+  <div class="build" id="build-leaf" hidden><p><b>Leaf catcher</b> · Missions 4 + 5. A wide lower frame and extra axles catch the leaves.</p><div class="trio"><figure class=""><div><img src="img/leaf-big.webp" loading="lazy" alt="Real photo of the leaf catcher"></div><figcaption>Real photo</figcaption></figure><figure class="render"><div><img src="img/leaf-3d.webp" loading="lazy" alt="3D model of the leaf catcher"></div><figcaption>3D model</figcaption></figure><figure class="render"><div><img src="img/leaf-on-robot.webp" loading="lazy" alt="3D model of the leaf catcher on our robot"></div><figcaption>On the robot</figcaption></figure></div></div>
+  <div class="build" id="build-lever" hidden><p><b>Platform lever</b> · Missions 8 + 9. The blue frame hinges, so driving forward lifts the platform.</p><div class="trio"><figure class=""><div><img src="img/lever-big.webp" loading="lazy" alt="Real photo of the platform lever"></div><figcaption>Real photo</figcaption></figure><figure class="render"><div><img src="img/lever-3d.webp" loading="lazy" alt="3D model of the platform lever"></div><figcaption>3D model</figcaption></figure><figure class="render"><div><img src="img/lever-on-robot.webp" loading="lazy" alt="3D model of the platform lever on our robot"></div><figcaption>On the robot</figcaption></figure></div></div>
+  <div class="build" id="build-seed" hidden><p><b>Seeds + rock</b> · Missions 1, 2 + 3. One plate carries the frames and arms for three missions.</p><div class="trio"><figure class=""><div><img src="img/seed-big.webp" loading="lazy" alt="Real photo of the seeds + rock"></div><figcaption>Real photo</figcaption></figure><figure class="render"><div><img src="img/seed-3d.webp" loading="lazy" alt="3D model of the seeds + rock"></div><figcaption>3D model</figcaption></figure><figure class="render"><div><img src="img/seed-on-robot.webp" loading="lazy" alt="3D model of the seeds + rock on our robot"></div><figcaption>On the robot</figcaption></figure></div></div>
+  <div class="build" id="build-crate" hidden><p><b>Seed crate</b> · Mission 12. One arm holds the crate. The long arm reaches for the red circle.</p><div class="trio"><figure class=""><div><img src="img/crate-big.webp" loading="lazy" alt="Real photo of the seed crate"></div><figcaption>Real photo</figcaption></figure><figure class="render"><div><img src="img/crate-3d.webp" loading="lazy" alt="3D model of the seed crate"></div><figcaption>3D model</figcaption></figure><figure class="render"><div><img src="img/crate-on-robot.webp" loading="lazy" alt="3D model of the seed crate on our robot"></div><figcaption>On the robot</figcaption></figure></div></div>
+  <div class="build" id="build-fork" hidden><p><b>Fork + paddle</b> · Missions 6, 7, 12 + 13. Each motor turns its own arm: a fork and a paddle.</p><div class="trio"><figure class=""><div><img src="img/fork-big.webp" loading="lazy" alt="Real photo of the fork + paddle"></div><figcaption>Real photo</figcaption></figure><figure class="render"><div><img src="img/fork-3d.webp" loading="lazy" alt="3D model of the fork + paddle"></div><figcaption>3D model</figcaption></figure><figure class="render"><div><img src="img/fork-on-robot.webp" loading="lazy" alt="3D model of the fork + paddle on our robot"></div><figcaption>On the robot</figcaption></figure></div></div>
+  <p class="credit">We built the robot. The 3D pictures were made with AI help by matching LEGO parts to our photos. Hidden parts are estimated.</p>
+</section>
 <section id="missions" class="extra wrap">
   <div class="eyebrow"><i></i> Robot game</div>
   <h2>Mission breakdown</h2>
